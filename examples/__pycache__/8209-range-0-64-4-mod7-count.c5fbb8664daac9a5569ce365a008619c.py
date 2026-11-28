@@ -1,0 +1,56 @@
+
+# apl-source:1
+# مثال 8209 — العدد من المدى 0 إلى 64 بخطوة 4 بعد (باقي على 7)
+# apl-source:2
+# count over range(0,64,4) mapped by mod7
+# apl-source:3
+# Demonstrates: برمجة متنوعة
+# apl-source:4
+#
+# apl-source:5
+# Run:  python apl.py examples/8209-range-0-64-4-mod7-count.apl
+# apl-source:6
+
+# apl-source:7
+# نمشي من البداية إلى النهاية بخطوة ثابتة
+# apl-source:8
+# ونطبق الدالة على كل قيمة
+# apl-source:9
+# ثم نختصر
+# apl-source:10
+
+# apl-source:11
+def تأكد_يساوي(فعلي, متوقع, اسم):
+  # apl-source:12
+  if فعلي != متوقع:
+    # apl-source:13
+    print("فشل:", اسم)
+    # apl-source:14
+    print("  متوقع:", متوقع)
+    # apl-source:15
+    print("  فعلي:", فعلي)
+    # apl-source:16
+    قياسي_نظام_اخرج(1)
+  # apl-source:17
+  print("ناجح:", اسم)
+# apl-source:18
+
+# apl-source:19
+def ف():
+  # apl-source:20
+  ر = []
+  # apl-source:21
+  خ = 0
+  # apl-source:22
+  while خ < 64:
+    # apl-source:23
+    ر = ر + [خ % 7]
+    # apl-source:24
+    خ = خ + (4)
+  # apl-source:25
+  return len(ر)
+# apl-source:26
+
+# apl-source:27
+تأكد_يساوي(ف(), 16, "المدى كله")
+# apl-source:28

@@ -1,0 +1,68 @@
+
+# apl-source:1
+# مثال 6735 — أكبر قيمة: من الأعداد المثلثية نأخذ الزوجي ثم (ضعف)
+# apl-source:2
+# max over tri sequence, keep even, map double
+# apl-source:3
+# Demonstrates: متتاليات ومعالجة
+# apl-source:4
+#
+# apl-source:5
+# Run:  python apl.py examples/6735-seq-tri-even-double-max.apl
+# apl-source:6
+
+# apl-source:7
+# نولّد أول ن حد من: الأعداد المثلثية
+# apl-source:8
+# نصفّي ثم نحوّل
+# apl-source:9
+# ثم نختصر النتيجة
+# apl-source:10
+
+# apl-source:11
+def تأكد_يساوي(فعلي, متوقع, اسم):
+  # apl-source:12
+  if فعلي != متوقع:
+    # apl-source:13
+    print("فشل:", اسم)
+    # apl-source:14
+    print("  متوقع:", متوقع)
+    # apl-source:15
+    print("  فعلي:", فعلي)
+    # apl-source:16
+    قياسي_نظام_اخرج(1)
+  # apl-source:17
+  print("ناجح:", اسم)
+# apl-source:18
+
+# apl-source:19
+def ف(ن):
+  # apl-source:20
+  ر = []
+  # apl-source:21
+  for ي in range(ن):
+    # apl-source:22
+    خ = ي * (ي + 1) // 2
+    # apl-source:23
+    if خ % 2 == 0:
+      # apl-source:24
+      ر = ر + [خ * 2]
+  # apl-source:25
+  if len(ر) == 0:
+    # apl-source:26
+    return 0
+  # apl-source:27
+  return max(ر)
+# apl-source:28
+
+# apl-source:29
+تأكد_يساوي(ف(0), 0, "حالة 1")
+# apl-source:30
+تأكد_يساوي(ف(1), 0, "حالة 2")
+# apl-source:31
+تأكد_يساوي(ف(5), 20, "حالة 3")
+# apl-source:32
+تأكد_يساوي(ف(10), 72, "حالة 4")
+# apl-source:33
+تأكد_يساوي(ف(15), 156, "حالة 5")
+# apl-source:34
