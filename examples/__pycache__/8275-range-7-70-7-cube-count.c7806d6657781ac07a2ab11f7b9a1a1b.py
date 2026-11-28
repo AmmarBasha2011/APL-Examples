@@ -1,0 +1,56 @@
+
+# apl-source:1
+# مثال 8275 — العدد من المدى 7 إلى 70 بخطوة 7 بعد (مكعب)
+# apl-source:2
+# count over range(7,70,7) mapped by cube
+# apl-source:3
+# Demonstrates: برمجة متنوعة
+# apl-source:4
+#
+# apl-source:5
+# Run:  python apl.py examples/8275-range-7-70-7-cube-count.apl
+# apl-source:6
+
+# apl-source:7
+# نمشي من البداية إلى النهاية بخطوة ثابتة
+# apl-source:8
+# ونطبق الدالة على كل قيمة
+# apl-source:9
+# ثم نختصر
+# apl-source:10
+
+# apl-source:11
+def تأكد_يساوي(فعلي, متوقع, اسم):
+  # apl-source:12
+  if فعلي != متوقع:
+    # apl-source:13
+    print("فشل:", اسم)
+    # apl-source:14
+    print("  متوقع:", متوقع)
+    # apl-source:15
+    print("  فعلي:", فعلي)
+    # apl-source:16
+    قياسي_نظام_اخرج(1)
+  # apl-source:17
+  print("ناجح:", اسم)
+# apl-source:18
+
+# apl-source:19
+def ف():
+  # apl-source:20
+  ر = []
+  # apl-source:21
+  خ = 7
+  # apl-source:22
+  while خ < 70:
+    # apl-source:23
+    ر = ر + [خ * خ * خ]
+    # apl-source:24
+    خ = خ + (7)
+  # apl-source:25
+  return len(ر)
+# apl-source:26
+
+# apl-source:27
+تأكد_يساوي(ف(), 9, "المدى كله")
+# apl-source:28

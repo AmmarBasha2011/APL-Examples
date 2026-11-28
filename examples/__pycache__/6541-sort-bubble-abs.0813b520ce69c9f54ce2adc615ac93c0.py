@@ -1,0 +1,78 @@
+
+# apl-source:1
+# مثال 6541 — ترتيب بالقيمة المطلقة بطريقة الفقاعات
+# apl-source:2
+# bubble sort abs
+# apl-source:3
+# Demonstrates: خوارزميات متنوعة
+# apl-source:4
+#
+# apl-source:5
+# Run:  python apl.py examples/6541-sort-bubble-abs.apl
+# apl-source:6
+
+# apl-source:7
+# طريقة الفقاعات مستقرة
+# apl-source:8
+# المفتاح يحدد الترتيب
+# apl-source:9
+
+# apl-source:10
+def تأكد_يساوي(فعلي, متوقع, اسم):
+  # apl-source:11
+  if فعلي != متوقع:
+    # apl-source:12
+    print("فشل:", اسم)
+    # apl-source:13
+    print("  متوقع:", متوقع)
+    # apl-source:14
+    print("  فعلي:", فعلي)
+    # apl-source:15
+    قياسي_نظام_اخرج(1)
+  # apl-source:16
+  print("ناجح:", اسم)
+# apl-source:17
+
+# apl-source:18
+def مفتاح(خ):
+  # apl-source:19
+  return abs(خ)
+# apl-source:20
+
+# apl-source:21
+def ف(ق):
+  # apl-source:22
+  ر = []
+  # apl-source:23
+  for خ in ق:
+    # apl-source:24
+    ر = ر + [خ]
+  # apl-source:25
+  ن = len(ر)
+  # apl-source:26
+  for ي in range(ن):
+    # apl-source:27
+    for ك in range(ن - 1 - ي):
+      # apl-source:28
+      if مفتاح(ر[ك]) > مفتاح(ر[ك + 1]):
+        # apl-source:29
+        ت = ر[ك]
+        # apl-source:30
+        ر[ك] = ر[ك + 1]
+        # apl-source:31
+        ر[ك + 1] = ت
+  # apl-source:32
+  return ر
+# apl-source:33
+
+# apl-source:34
+تأكد_يساوي(ف([5, 3, 8, -2, 7, 1, 10, -6, 4]), [1, -2, 3, 4, 5, -6, 7, 8, 10], "حالة 1")
+# apl-source:35
+تأكد_يساوي(ف([12, 9, 15, 3, 3, 6, 0, -9]), [0, 3, 3, 6, 9, -9, 12, 15], "حالة 2")
+# apl-source:36
+تأكد_يساوي(ف([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], "حالة 3")
+# apl-source:37
+تأكد_يساوي(ف([20, -11, 14, 7, -3, 8, 19, 2, 2, 13]), [2, 2, -3, 7, 8, -11, 13, 14, 19, 20], "حالة 4")
+# apl-source:38
+تأكد_يساوي(ف([]), [], "حالة 5")
+# apl-source:39
