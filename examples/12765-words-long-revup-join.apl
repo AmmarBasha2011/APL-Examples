@@ -1,0 +1,28 @@
+# مثال 12765 — جملة: ناخد الكلمات الكلمات الأطول من 4 حروف، نطبّق العكس بحروف كبيرة، ونطلع الدمج بمسافة
+# words filter long, map revup, reduce join
+# Demonstrates: معالجة الجمل كلمة كلمة
+#
+# Run:  python apl.py examples/12765-words-long-revup-join.apl
+
+# نقسم الجملة لكلمات
+# نفلتر ونحوّل ونجمع
+
+دالة تأكد_يساوي(فعلي, متوقع, اسم):
+  لو فعلي != متوقع:
+    اطبع "فشل:", اسم
+    اطبع "  متوقع:", متوقع
+    اطبع "  فعلي:", فعلي
+    قياسي_نظام_اخرج(1)
+  اطبع "ناجح:", اسم
+
+دالة ف(s):
+  r = []
+  لكل w في s.تقسيم():
+    لو طول(w) > 4:
+      r.أضف(w[::-1].علوي())
+  ارجع " ".ضم(r)
+تأكد_يساوي(ف(""), "", "حالة 1")
+تأكد_يساوي(ف("the"), "", "حالة 2")
+تأكد_يساوي(ف("river fox rocket data window"), "REVIR TEKCOR WODNIW", "حالة 3")
+تأكد_يساوي(ف("planet apple tree lazy jumps"), "TENALP ELPPA SPMUJ", "حالة 4")
+تأكد_يساوي(ف("stone noon river river quick dog fox"), "ENOTS REVIR REVIR KCIUQ", "حالة 5")
