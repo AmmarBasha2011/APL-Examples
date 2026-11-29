@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: run this shard (5000 examples)
-        run: python apl/tools/verify_examples.py --dir examples --fast --baseline tools/example_baseline.json --only $((${{ matrix.shard }} * 5000 + 1)) --limit 5000
+        run: python apl/tools/verify_examples.py --dir examples --fast --baseline tools/example_baseline.json --shard ${{ matrix.shard }}/20
 
   full:
     name: sample (interpreter + playground)
