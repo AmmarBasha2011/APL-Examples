@@ -13,13 +13,9 @@ permissions:
 
 jobs:
   fast:
-    name: examples shard ${{ matrix.shard }} (interpreter)
+    name: all examples (interpreter)
     runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -29,11 +25,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: run this shard (5000 examples)
-        run: python apl/tools/verify_examples.py --dir examples --fast --baseline tools/example_baseline.json --shard ${{ matrix.shard }}/20
+      - name: run every example
+        run: python apl/tools/verify_examples.py --dir examples --fast --baseline tools/example_baseline.json
 
   full:
-    name: sample (interpreter + playground)
+    name: all examples (interpreter + playground)
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -45,5 +41,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: run a 3000-example sample in both modes
-        run: python apl/tools/verify_examples.py --dir examples --baseline tools/example_baseline.json --sample 3000
+      - name: run every example in both modes
+        run: python apl/tools/verify_examples.py --dir examples --baseline tools/example_baseline.json
