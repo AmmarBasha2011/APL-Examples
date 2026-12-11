@@ -16408,5 +16408,245 @@
     "name": "Fish freshness",
     "file": "2735-fish-freshness.apl",
     "summary": "مثال 2735 — طزاجة السمك"
+  },
+  {
+    "number": "2736",
+    "name": "Renewing a licence",
+    "file": "2736-permit-renewal.apl",
+    "summary": "مثال 2736 — تجديد الترخيص"
+  },
+  {
+    "number": "2737",
+    "name": "A landline bill",
+    "file": "2737-landline-bill.apl",
+    "summary": "مثال 2737 — فاتورة التليفون الأرضي"
+  },
+  {
+    "number": "2738",
+    "name": "Checking internet speed",
+    "file": "2738-internet-speed.apl",
+    "summary": "مثال 2738 — سرعة النت"
+  },
+  {
+    "number": "2739",
+    "name": "A prepaid electricity meter",
+    "file": "2739-electricity-prepaid.apl",
+    "summary": "مثال 2739 — عداد الكهرباء مسبق الدفع"
+  },
+  {
+    "number": "2740",
+    "name": "A water leak",
+    "file": "2740-water-leak.apl",
+    "summary": "مثال 2740 — تسريب مياه"
+  },
+  {
+    "number": "2741",
+    "name": "A power cut schedule",
+    "file": "2741-load-shedding.apl",
+    "summary": "مثال 2741 — جدول تخفيف الأحمال"
+  },
+  {
+    "number": "2742",
+    "name": "Street lights out",
+    "file": "2742-street-lighting.apl",
+    "summary": "مثال 2742 — أعمدة النور"
+  },
+  {
+    "number": "2743",
+    "name": "Prioritising road repairs",
+    "file": "2743-road-repair-priority.apl",
+    "summary": "مثال 2743 — أولوية إصلاح الطرق"
+  },
+  {
+    "number": "2744",
+    "name": "Placing bins",
+    "file": "2744-waste-bins.apl",
+    "summary": "مثال 2744 — توزيع سلال المهملات"
+  },
+  {
+    "number": "2745",
+    "name": "Tree planting",
+    "file": "2745-tree-planting.apl",
+    "summary": "مثال 2745 — زراعة الأشجار"
+  },
+  {
+    "number": "2746",
+    "name": "Classroom furniture",
+    "file": "2746-school-furniture.apl",
+    "summary": "مثال 2746 — أثاث الفصول"
+  },
+  {
+    "number": "2747",
+    "name": "Lab equipment sharing",
+    "file": "2747-lab-equipment.apl",
+    "summary": "مثال 2747 — أجهزة المعمل"
+  },
+  {
+    "number": "2748",
+    "name": "Cataloguing a book",
+    "file": "2748-library-catalog.apl",
+    "summary": "مثال 2748 — فهرسة كتاب"
+  },
+  {
+    "number": "2749",
+    "name": "A reading list",
+    "file": "2749-reading-list.apl",
+    "summary": "مثال 2749 — قايمة قراءة"
+  },
+  {
+    "number": "2750",
+    "name": "Waiving a library fine",
+    "file": "2750-book-fine-waiver.apl",
+    "summary": "مثال 2750 — إعفاء من الغرامة"
+  },
+  {
+    "number": "2751",
+    "name": "An event budget",
+    "file": "2751-event-budget.apl",
+    "summary": "مثال 2751 — ميزانية حفلة"
+  },
+  {
+    "number": "2752",
+    "name": "Guest list",
+    "file": "2752-invitation-list.apl",
+    "summary": "مثال 2752 — قايمة الدعوات"
+  },
+  {
+    "number": "2753",
+    "name": "Seating plan",
+    "file": "2753-seating-plan.apl",
+    "summary": "مثال 2753 — خطة الجلوس"
+  },
+  {
+    "number": "2754",
+    "name": "Catering leftovers",
+    "file": "2754-catering-leftovers.apl",
+    "summary": "مثال 2754 — بواقي التموين"
+  },
+  {
+    "number": "2755",
+    "name": "Volunteer shifts",
+    "file": "2755-volunteer-shifts.apl",
+    "summary": "مثال 2755 — ورديات المتطوعين"
+  },
+  {
+    "number": "2756",
+    "name": "A dental recall",
+    "file": "2756-dental-recall.apl",
+    "summary": "مثال 2756 — استدعاء مريض الأسنان"
+  },
+  {
+    "number": "2757",
+    "name": "Eyeglass prescription validity",
+    "file": "2757-eyeglass-prescription.apl",
+    "summary": "مثال 2757 — صلاحية مقاس النظارة"
+  },
+  {
+    "number": "2758",
+    "name": "Physiotherapy sessions",
+    "file": "2758-physio-sessions.apl",
+    "summary": "مثال 2758 — جلسات العلاج الطبيعي"
+  },
+  {
+    "number": "2759",
+    "name": "Carer to resident ratio",
+    "file": "2759-home-care-ratio.apl",
+    "summary": "مثال 2759 — نسبة الممرضين"
+  },
+  {
+    "number": "2760",
+    "name": "The nap schedule",
+    "file": "2760-nursery-nap.apl",
+    "summary": "مثال 2760 — جدول القيلولة"
+  },
+  {
+    "number": "2761",
+    "name": "Booking a driving test",
+    "file": "2761-driving-test.apl",
+    "summary": "مثال 2761 — حجز اختبار القيادة"
+  },
+  {
+    "number": "2762",
+    "name": "Vehicle registration renewal",
+    "file": "2762-vehicle-registration.apl",
+    "summary": "مثال 2762 — تجديد رخصة العربية"
+  },
+  {
+    "number": "2763",
+    "name": "Documents for a claim",
+    "file": "2763-claim-documents.apl",
+    "summary": "مثال 2763 — مستندات المطالبة"
+  },
+  {
+    "number": "2764",
+    "name": "Court hearing schedule",
+    "file": "2764-hearing-schedule.apl",
+    "summary": "مثال 2764 — جدول الجلسات"
+  },
+  {
+    "number": "2765",
+    "name": "Paying a traffic fine",
+    "file": "2765-fine-payment.apl",
+    "summary": "مثال 2765 — دفع المخالفة"
+  },
+  {
+    "number": "2766",
+    "name": "A duty drawback",
+    "file": "2766-drawback.apl",
+    "summary": "مثال 2766 — رد الرسوم الجمركية"
+  },
+  {
+    "number": "2767",
+    "name": "Export documents",
+    "file": "2767-export-docs.apl",
+    "summary": "مثال 2767 — مستندات التصدير"
+  },
+  {
+    "number": "2768",
+    "name": "Comparing freight quotes",
+    "file": "2768-freight-quote.apl",
+    "summary": "مثال 2768 — مقارنة عروض الشحن"
+  },
+  {
+    "number": "2769",
+    "name": "Filling a container",
+    "file": "2769-container-fill.apl",
+    "summary": "مثال 2769 — تعبئة الكونتينر"
+  },
+  {
+    "number": "2770",
+    "name": "Dock schedule",
+    "file": "2770-dock-schedule.apl",
+    "summary": "مثال 2770 — جدول الأرصفة"
+  },
+  {
+    "number": "2771",
+    "name": "Processing a return",
+    "file": "2771-return-processing.apl",
+    "summary": "مثال 2771 — معالجة المرتجع"
+  },
+  {
+    "number": "2772",
+    "name": "Replenishing a shelf",
+    "file": "2772-shelf-replenishment.apl",
+    "summary": "مثال 2772 — تعبئة الرف"
+  },
+  {
+    "number": "2773",
+    "name": "Checking a planogram",
+    "file": "2773-planogram-check.apl",
+    "summary": "مثال 2773 — مطابقة العرض"
+  },
+  {
+    "number": "2774",
+    "name": "Queue tickets",
+    "file": "2774-queue-number.apl",
+    "summary": "مثال 2774 — أرقام الانتظار"
+  },
+  {
+    "number": "2775",
+    "name": "Closing a till",
+    "file": "2775-counter-close.apl",
+    "summary": "مثال 2775 — تقفيل الكاشير"
   }
 ]
