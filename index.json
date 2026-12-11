@@ -13780,5 +13780,245 @@
     "name": "Column totals in a table",
     "file": "2297-sum-columns.apl",
     "summary": "مثال 2297 — مجموع أعمدة جدول"
+  },
+  {
+    "number": "2298",
+    "name": "The idafa construct",
+    "file": "2298-idafa.apl",
+    "summary": "مثال 2298 — الإضافة"
+  },
+  {
+    "number": "2299",
+    "name": "Noun before adjective",
+    "file": "2299-noun-adjective-order.apl",
+    "summary": "مثال 2299 — ترتيب الاسم والصفة"
+  },
+  {
+    "number": "2300",
+    "name": "Kana and its sisters",
+    "file": "2300-kana-sisters.apl",
+    "summary": "مثال 2300 — كان وأخواتها"
+  },
+  {
+    "number": "2301",
+    "name": "The passive voice",
+    "file": "2301-passive-voice.apl",
+    "summary": "مثال 2301 — المبني للمجهول"
+  },
+  {
+    "number": "2302",
+    "name": "The active participle",
+    "file": "2302-active-participle.apl",
+    "summary": "مثال 2302 — اسم الفاعل"
+  },
+  {
+    "number": "2303",
+    "name": "The verbal noun",
+    "file": "2303-masdar.apl",
+    "summary": "مثال 2303 — المصدر"
+  },
+  {
+    "number": "2304",
+    "name": "The tenth verb form",
+    "file": "2304-verb-form-ten.apl",
+    "summary": "مثال 2304 — وزن استفعل"
+  },
+  {
+    "number": "2305",
+    "name": "Normalizing hamza for comparison",
+    "file": "2305-hamza-rule.apl",
+    "summary": "مثال 2305 — توحيد الهمزة للمقارنة"
+  },
+  {
+    "number": "2306",
+    "name": "Assimilation of the definite article",
+    "file": "2306-alef-lam-assimilation.apl",
+    "summary": "مثال 2306 — إدغام لام التعريف"
+  },
+  {
+    "number": "2307",
+    "name": "Fractions and decimals",
+    "file": "2307-fractions-decimals.apl",
+    "summary": "مثال 2307 — الكسور والأعداد العشرية"
+  },
+  {
+    "number": "2308",
+    "name": "Ordinal dates",
+    "file": "2308-ordinal-dates.apl",
+    "summary": "مثال 2308 — التاريخ بالترتيب"
+  },
+  {
+    "number": "2309",
+    "name": "Prayer names",
+    "file": "2309-prayer-names.apl",
+    "summary": "مثال 2309 — أسماء الصلوات"
+  },
+  {
+    "number": "2310",
+    "name": "Parts of the day",
+    "file": "2310-day-parts.apl",
+    "summary": "مثال 2310 — أجزاء اليوم"
+  },
+  {
+    "number": "2311",
+    "name": "The Gulf weekend",
+    "file": "2311-weekend-gulf.apl",
+    "summary": "مثال 2311 — الأجازة في الخليج"
+  },
+  {
+    "number": "2312",
+    "name": "Conjugating the past tense",
+    "file": "2312-verb-conjugation.apl",
+    "summary": "مثال 2312 — تصريف الفعل الماضي"
+  },
+  {
+    "number": "2313",
+    "name": "Negating the past with lam",
+    "file": "2313-negation-past.apl",
+    "summary": "مثال 2313 — نفي الماضي بلم"
+  },
+  {
+    "number": "2314",
+    "name": "The vocative particle",
+    "file": "2314-vocative-ya.apl",
+    "summary": "مثال 2314 — النداء بـيا"
+  },
+  {
+    "number": "2315",
+    "name": "Conditional with idha",
+    "file": "2315-conditional-if.apl",
+    "summary": "مثال 2315 — الشرط بإذا"
+  },
+  {
+    "number": "2316",
+    "name": "Comparison with min",
+    "file": "2316-comparison-min.apl",
+    "summary": "مثال 2316 — المقارنة بأفعل من"
+  },
+  {
+    "number": "2317",
+    "name": "The superlative with the definite article",
+    "file": "2317-superlative-definite.apl",
+    "summary": "مثال 2317 — التفضيل بالألف واللام"
+  },
+  {
+    "number": "2318",
+    "name": "Non-human plurals take feminine singular",
+    "file": "2318-nonhuman-plural.apl",
+    "summary": "مثال 2318 — جمع غير العاقل"
+  },
+  {
+    "number": "2319",
+    "name": "Prepositions with pronouns",
+    "file": "2319-preposition-pronoun.apl",
+    "summary": "مثال 2319 — حرف الجر مع الضمير"
+  },
+  {
+    "number": "2320",
+    "name": "The purpose lam",
+    "file": "2320-purpose-lam.apl",
+    "summary": "مثال 2320 — لام التعليل"
+  },
+  {
+    "number": "2321",
+    "name": "The relative clause",
+    "file": "2321-relative-clause.apl",
+    "summary": "مثال 2321 — الجملة الموصولة"
+  },
+  {
+    "number": "2322",
+    "name": "Exclamation with ma af'ala",
+    "file": "2322-exclamation-ma.apl",
+    "summary": "مثال 2322 — التعجب بما أفعل"
+  },
+  {
+    "number": "2323",
+    "name": "Verb agreement with the dual",
+    "file": "2323-dual-verb.apl",
+    "summary": "مثال 2323 — الفعل مع المثنى"
+  },
+  {
+    "number": "2324",
+    "name": "The counted noun after numbers",
+    "file": "2324-numbers-genitive.apl",
+    "summary": "مثال 2324 — المعدود بعد الأعداد"
+  },
+  {
+    "number": "2325",
+    "name": "Phone prefixes",
+    "file": "2325-phone-prefix.apl",
+    "summary": "مثال 2325 — مقدمة رقم التليفون"
+  },
+  {
+    "number": "2326",
+    "name": "Postal codes",
+    "file": "2326-postal-code.apl",
+    "summary": "مثال 2326 — الرقم البريدي"
+  },
+  {
+    "number": "2327",
+    "name": "Matching names",
+    "file": "2327-name-matching.apl",
+    "summary": "مثال 2327 — مطابقة الأسماء"
+  },
+  {
+    "number": "2328",
+    "name": "Parsing an address",
+    "file": "2328-address-parse.apl",
+    "summary": "مثال 2328 — تفكيك العنوان"
+  },
+  {
+    "number": "2329",
+    "name": "Sorting text that contains numbers",
+    "file": "2329-sort-numeric.apl",
+    "summary": "مثال 2329 — ترتيب نصي فيه أرقام"
+  },
+  {
+    "number": "2330",
+    "name": "Currency conversion",
+    "file": "2330-currency-convert.apl",
+    "summary": "مثال 2330 — تحويل عملة"
+  },
+  {
+    "number": "2331",
+    "name": "Value added tax",
+    "file": "2331-vat-calc.apl",
+    "summary": "مثال 2331 — ضريبة القيمة المضافة"
+  },
+  {
+    "number": "2332",
+    "name": "Loyalty points",
+    "file": "2332-loyalty-points.apl",
+    "summary": "مثال 2332 — نقاط الولاء"
+  },
+  {
+    "number": "2333",
+    "name": "Shipping cost by weight",
+    "file": "2333-shipping-cost.apl",
+    "summary": "مثال 2333 — تكلفة الشحن بالوزن"
+  },
+  {
+    "number": "2334",
+    "name": "Delivery windows",
+    "file": "2334-delivery-window.apl",
+    "summary": "مثال 2334 — نافذة التوصيل"
+  },
+  {
+    "number": "2335",
+    "name": "Tracking price changes",
+    "file": "2335-price-history.apl",
+    "summary": "مثال 2335 — تتبع تغير السعر"
+  },
+  {
+    "number": "2336",
+    "name": "Numbering lines",
+    "file": "2336-line-numbers.apl",
+    "summary": "مثال 2336 — ترقيم الأسطر"
+  },
+  {
+    "number": "2337",
+    "name": "A full date in Arabic",
+    "file": "2337-ordinal-date-full.apl",
+    "summary": "مثال 2337 — تاريخ كامل بالعربي"
   }
 ]

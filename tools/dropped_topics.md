@@ -109,3 +109,21 @@
 | فحص السنة الكبيسة | leap years، leap years between |
 | توزيع مناوبات باسم shift | xorshift، caesar shift |
 | كشف الإيموجي | emoji grapheme split |
+
+## دفعة 2298-2337
+
+| الفكرة المرفوضة | المثال الموجود |
+| --- | --- |
+| إن وأخواتها (توكيد) | 2220 |
+| وزن الكلمة/القالب | word pattern |
+| جمع التكسير بالجدول | 2169 |
+| المعدود 11-99 | 2324 (نسخة أعمق) |
+| الشهور الهجرية | 2177 |
+| توقيت القاهرة | cairo metro fare، cairo taxi fare |
+| فحص IBAN | iban check |
+| لوحة السيارة | template method |
+| الرقم القومي المصري | egypt national id |
+| إجمالي الفاتورة مع الضريبة | 2101، invoice total with vat |
+| خصم بشرائح | 1148، discount tier price calc |
+| تنبيه المخزون | 1398، inventory restock alerts |
+| علامات الاتجاه (bidi) في المخرجات | playground بيضيفها لوحده، اتجنبناها |
