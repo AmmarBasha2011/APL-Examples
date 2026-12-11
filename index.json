@@ -15448,5 +15448,245 @@
     "name": "Checking a legal notice",
     "file": "2575-notice-letter-check.apl",
     "summary": "مثال 2575 — فحص إخطار قانوني"
+  },
+  {
+    "number": "2576",
+    "name": "The minimum payment trap",
+    "file": "2576-minimum-payment.apl",
+    "summary": "مثال 2576 — أقل قسط في البطاقة"
+  },
+  {
+    "number": "2577",
+    "name": "The debt snowball order",
+    "file": "2577-debt-snowball.apl",
+    "summary": "مثال 2577 — ترتيب سداد الديون"
+  },
+  {
+    "number": "2578",
+    "name": "The byline and the dateline",
+    "file": "2578-byline-dateline.apl",
+    "summary": "مثال 2578 — سطر المصدر في الخبر"
+  },
+  {
+    "number": "2579",
+    "name": "Pulling quotes with who said them",
+    "file": "2579-quote-attribution.apl",
+    "summary": "مثال 2579 — الاقتباس ونسبته"
+  },
+  {
+    "number": "2580",
+    "name": "Post length with links",
+    "file": "2580-post-length.apl",
+    "summary": "مثال 2580 — طول المنشور"
+  },
+  {
+    "number": "2581",
+    "name": "Seed rate per feddan",
+    "file": "2581-seed-rate.apl",
+    "summary": "مثال 2581 — معدل التقاوي"
+  },
+  {
+    "number": "2582",
+    "name": "Checking a birth registration form",
+    "file": "2582-birth-form-check.apl",
+    "summary": "مثال 2582 — فحص شهادة ميلاد"
+  },
+  {
+    "number": "2583",
+    "name": "When the meter rolls over",
+    "file": "2583-meter-rollover.apl",
+    "summary": "مثال 2583 — العداد لما يلف"
+  },
+  {
+    "number": "2584",
+    "name": "The attendance warning",
+    "file": "2584-attendance-warning.apl",
+    "summary": "مثال 2584 — إنذار الغياب"
+  },
+  {
+    "number": "2585",
+    "name": "The limitation deadline",
+    "file": "2585-limitation-deadline.apl",
+    "summary": "مثال 2585 — مدة التقادم"
+  },
+  {
+    "number": "2586",
+    "name": "End-of-service pay",
+    "file": "2586-end-of-service.apl",
+    "summary": "مثال 2586 — مكافأة نهاية الخدمة"
+  },
+  {
+    "number": "2587",
+    "name": "Discount before VAT",
+    "file": "2587-discount-vat-order.apl",
+    "summary": "مثال 2587 — الخصم قبل الضريبة"
+  },
+  {
+    "number": "2588",
+    "name": "Withholding on services",
+    "file": "2588-withholding.apl",
+    "summary": "مثال 2588 — خصم المنبع"
+  },
+  {
+    "number": "2589",
+    "name": "Teacher load",
+    "file": "2589-teacher-load.apl",
+    "summary": "مثال 2589 — نصاب المدرس"
+  },
+  {
+    "number": "2590",
+    "name": "Packs per month",
+    "file": "2590-pack-rounding.apl",
+    "summary": "مثال 2590 — عدد العلب الشهرية"
+  },
+  {
+    "number": "2591",
+    "name": "Ordering renewal appointments",
+    "file": "2591-appointment-order.apl",
+    "summary": "مثال 2591 — ترتيب مواعيد التجديد"
+  },
+  {
+    "number": "2592",
+    "name": "Cash-on-delivery fee",
+    "file": "2592-cod-fee.apl",
+    "summary": "مثال 2592 — رسوم الدفع عند الاستلام"
+  },
+  {
+    "number": "2593",
+    "name": "Buy two, get one free",
+    "file": "2593-buy-two-get-one.apl",
+    "summary": "مثال 2593 — اشترِ اتنين وخد التالت"
+  },
+  {
+    "number": "2594",
+    "name": "Returning a deposit",
+    "file": "2594-deposit-return.apl",
+    "summary": "مثال 2594 — رد التأمين"
+  },
+  {
+    "number": "2595",
+    "name": "Reading time",
+    "file": "2595-reading-time.apl",
+    "summary": "مثال 2595 — وقت القراءة"
+  },
+  {
+    "number": "2596",
+    "name": "When a voucher runs out",
+    "file": "2596-voucher-expiry.apl",
+    "summary": "مثال 2596 — صلاحية الكوبون"
+  },
+  {
+    "number": "2597",
+    "name": "Line discounts on an invoice",
+    "file": "2597-invoice-total.apl",
+    "summary": "مثال 2597 — إجمالي فاتورة بخصم سطري"
+  },
+  {
+    "number": "2598",
+    "name": "Take-home pay",
+    "file": "2598-salary-net.apl",
+    "summary": "مثال 2598 — الراتب الصافي"
+  },
+  {
+    "number": "2599",
+    "name": "Expected delivery date",
+    "file": "2599-shipping-eta.apl",
+    "summary": "مثال 2599 — ميعاد الوصول المتوقع"
+  },
+  {
+    "number": "2600",
+    "name": "Stock count variance",
+    "file": "2600-stock-count-variance.apl",
+    "summary": "مثال 2600 — فرق الجرد"
+  },
+  {
+    "number": "2601",
+    "name": "Gym membership pricing",
+    "file": "2601-membership-fee.apl",
+    "summary": "مثال 2601 — اشتراك النادي"
+  },
+  {
+    "number": "2602",
+    "name": "The return window",
+    "file": "2602-return-window.apl",
+    "summary": "مثال 2602 — مدة الاسترجاع"
+  },
+  {
+    "number": "2603",
+    "name": "Bulk pricing breaks",
+    "file": "2603-bulk-break.apl",
+    "summary": "مثال 2603 — سعر الكمية"
+  },
+  {
+    "number": "2604",
+    "name": "Night shift premium",
+    "file": "2604-shift-premium.apl",
+    "summary": "مثال 2604 — بدل الوردية الليلية"
+  },
+  {
+    "number": "2605",
+    "name": "Splitting an address",
+    "file": "2605-address-parse.apl",
+    "summary": "مثال 2605 — تفكيك العنوان"
+  },
+  {
+    "number": "2606",
+    "name": "Property tax on rental value",
+    "file": "2606-property-tax.apl",
+    "summary": "مثال 2606 — الضريبة العقارية"
+  },
+  {
+    "number": "2607",
+    "name": "Consolidating parcels",
+    "file": "2607-parcel-consolidation.apl",
+    "summary": "مثال 2607 — تجميع الشحنات"
+  },
+  {
+    "number": "2608",
+    "name": "Reading a lab result",
+    "file": "2608-lab-range.apl",
+    "summary": "مثال 2608 — قراءة التحليل"
+  },
+  {
+    "number": "2609",
+    "name": "Ranking a class",
+    "file": "2609-report-rank.apl",
+    "summary": "مثال 2609 — ترتيب الطلاب"
+  },
+  {
+    "number": "2610",
+    "name": "Renewal notice",
+    "file": "2610-renewal-notice.apl",
+    "summary": "مثال 2610 — إخطار التجديد"
+  },
+  {
+    "number": "2611",
+    "name": "Approving a price change",
+    "file": "2611-price-approval.apl",
+    "summary": "مثال 2611 — اعتماد تغيير السعر"
+  },
+  {
+    "number": "2612",
+    "name": "A fixed list of typo fixes",
+    "file": "2612-typo-fixes.apl",
+    "summary": "مثال 2612 — تصحيحات ثابتة"
+  },
+  {
+    "number": "2613",
+    "name": "Pesticide dose",
+    "file": "2613-pesticide-dose.apl",
+    "summary": "مثال 2613 — جرعة المبيد"
+  },
+  {
+    "number": "2614",
+    "name": "The emergency fund",
+    "file": "2614-emergency-fund.apl",
+    "summary": "مثال 2614 — صندوق الطوارئ"
+  },
+  {
+    "number": "2615",
+    "name": "Queue priority",
+    "file": "2615-queue-priority.apl",
+    "summary": "مثال 2615 — أولوية الطابور"
   }
 ]
