@@ -13006,5 +13006,305 @@
     "name": "Number of pages",
     "file": "2168-pagination.apl",
     "summary": "مثال 2168 — عدد الصفحات"
+  },
+  {
+    "number": "2169",
+    "name": "Broken plurals from a table",
+    "file": "2169-broken-plural.apl",
+    "summary": "مثال 2169 — جمع التكسير بجدول"
+  },
+  {
+    "number": "2170",
+    "name": "Adjective agreement",
+    "file": "2170-adjective-agreement.apl",
+    "summary": "مثال 2170 — مطابقة الصفة للموصوف"
+  },
+  {
+    "number": "2171",
+    "name": "Attached possessive pronouns",
+    "file": "2171-possessive-suffix.apl",
+    "summary": "مثال 2171 — ضمائر الملكية الملتصقة"
+  },
+  {
+    "number": "2172",
+    "name": "Attached prepositions",
+    "file": "2172-preposition-prefix.apl",
+    "summary": "مثال 2172 — حروف الجر الملتصقة"
+  },
+  {
+    "number": "2173",
+    "name": "Arabic question words",
+    "file": "2173-question-words.apl",
+    "summary": "مثال 2173 — أدوات الاستفهام"
+  },
+  {
+    "number": "2174",
+    "name": "Demonstratives",
+    "file": "2174-demonstratives.apl",
+    "summary": "مثال 2174 — أسماء الإشارة"
+  },
+  {
+    "number": "2175",
+    "name": "Stripping conjunctions",
+    "file": "2175-conjunction-strip.apl",
+    "summary": "مثال 2175 — شيل حروف العطف"
+  },
+  {
+    "number": "2176",
+    "name": "Verb person prefixes",
+    "file": "2176-verb-prefix.apl",
+    "summary": "مثال 2176 — بادئات الأفعال"
+  },
+  {
+    "number": "2177",
+    "name": "Hijri month names",
+    "file": "2177-hijri-months.apl",
+    "summary": "مثال 2177 — أسماء الشهور الهجرية"
+  },
+  {
+    "number": "2178",
+    "name": "Greeting by the hour",
+    "file": "2178-greeting-hour.apl",
+    "summary": "مثال 2178 — التحية حسب الساعة"
+  },
+  {
+    "number": "2179",
+    "name": "Polite address forms",
+    "file": "2179-polite-forms.apl",
+    "summary": "مثال 2179 — صيغ الأدب في المخاطبة"
+  },
+  {
+    "number": "2180",
+    "name": "Reversing the letters of a word",
+    "file": "2180-reverse-letters.apl",
+    "summary": "مثال 2180 — عكس حروف الكلمة"
+  },
+  {
+    "number": "2181",
+    "name": "Mapping dialect words to standard Arabic",
+    "file": "2181-dialect-map.apl",
+    "summary": "مثال 2181 — من العامية للفصحى"
+  },
+  {
+    "number": "2182",
+    "name": "Transliterating Arabic to Latin letters",
+    "file": "2182-transliterate.apl",
+    "summary": "مثال 2182 — نقل الحروف العربية للاتيني"
+  },
+  {
+    "number": "2183",
+    "name": "A normalized search key for Arabic",
+    "file": "2183-search-key.apl",
+    "summary": "مثال 2183 — مفتاح بحث موحد للعربي"
+  },
+  {
+    "number": "2184",
+    "name": "A date written in Arabic-Indic digits",
+    "file": "2184-arabic-date.apl",
+    "summary": "مثال 2184 — تاريخ بأرقام عربية"
+  },
+  {
+    "number": "2185",
+    "name": "The first sentence as a summary",
+    "file": "2185-first-sentence.apl",
+    "summary": "مثال 2185 — أول جملة كملخص"
+  },
+  {
+    "number": "2186",
+    "name": "Nationality adjectives",
+    "file": "2186-nationality.apl",
+    "summary": "مثال 2186 — النسبة للبلد"
+  },
+  {
+    "number": "2187",
+    "name": "Guessing a name's gender from its ending",
+    "file": "2187-name-gender.apl",
+    "summary": "مثال 2187 — تخمين جنس الاسم"
+  },
+  {
+    "number": "2188",
+    "name": "Currency by country",
+    "file": "2188-currency-country.apl",
+    "summary": "مثال 2188 — عملة البلد"
+  },
+  {
+    "number": "2189",
+    "name": "The accusative tanween",
+    "file": "2189-tanween-nasb.apl",
+    "summary": "مثال 2189 — تنوين النصب"
+  },
+  {
+    "number": "2190",
+    "name": "The kaaf of comparison",
+    "file": "2190-kaaf-similarity.apl",
+    "summary": "مثال 2190 — كاف التشبيه"
+  },
+  {
+    "number": "2191",
+    "name": "Sorting words by length",
+    "file": "2191-sort-words-length.apl",
+    "summary": "مثال 2191 — ترتيب الكلمات بالطول"
+  },
+  {
+    "number": "2192",
+    "name": "Trimming marks and spaces at the edges",
+    "file": "2192-trim-marks.apl",
+    "summary": "مثال 2192 — تنظيف أطراف النص"
+  },
+  {
+    "number": "2193",
+    "name": "Numbers mixed into Arabic text",
+    "file": "2193-mixed-number-words.apl",
+    "summary": "مثال 2193 — أرقام وسط الكلام"
+  },
+  {
+    "number": "2194",
+    "name": "Average sentence length",
+    "file": "2194-sentence-length.apl",
+    "summary": "مثال 2194 — متوسط طول الجملة"
+  },
+  {
+    "number": "2195",
+    "name": "Wrapping text with an indent",
+    "file": "2195-wrap-indent.apl",
+    "summary": "مثال 2195 — لف النص بمسافة بادئة"
+  },
+  {
+    "number": "2196",
+    "name": "Collapsing repeated blank lines",
+    "file": "2196-blank-lines.apl",
+    "summary": "مثال 2196 — شيل السطور الفاضية المكررة"
+  },
+  {
+    "number": "2197",
+    "name": "Sorting without case sensitivity",
+    "file": "2197-sort-casefold.apl",
+    "summary": "مثال 2197 — ترتيب بدون حساسية لحالة الحرف"
+  },
+  {
+    "number": "2198",
+    "name": "Highlighting a match in text",
+    "file": "2198-highlight.apl",
+    "summary": "مثال 2198 — تمييز كلمة في نص"
+  },
+  {
+    "number": "2199",
+    "name": "Extracting email addresses from text",
+    "file": "2199-extract-emails.apl",
+    "summary": "مثال 2199 — استخراج الإيميلات من نص"
+  },
+  {
+    "number": "2200",
+    "name": "Extracting links from text",
+    "file": "2200-extract-urls.apl",
+    "summary": "مثال 2200 — استخراج الروابط من نص"
+  },
+  {
+    "number": "2201",
+    "name": "Sorting the lines of a text",
+    "file": "2201-sort-lines.apl",
+    "summary": "مثال 2201 — ترتيب سطور ملف"
+  },
+  {
+    "number": "2202",
+    "name": "The longest line",
+    "file": "2202-longest-line.apl",
+    "summary": "مثال 2202 — أطول سطر"
+  },
+  {
+    "number": "2203",
+    "name": "Classifying characters in text",
+    "file": "2203-char-classes.apl",
+    "summary": "مثال 2203 — تصنيف حروف النص"
+  },
+  {
+    "number": "2204",
+    "name": "Is the word an isogram?",
+    "file": "2204-isogram.apl",
+    "summary": "مثال 2204 — هل الكلمة بلا حرف مكرر؟"
+  },
+  {
+    "number": "2205",
+    "name": "The most common letter",
+    "file": "2205-common-letter.apl",
+    "summary": "مثال 2205 — الحرف الأكثر تكرارا"
+  },
+  {
+    "number": "2206",
+    "name": "Safe division",
+    "file": "2206-safe-divide.apl",
+    "summary": "مثال 2206 — قسمة آمنة"
+  },
+  {
+    "number": "2207",
+    "name": "Comparing decimal numbers",
+    "file": "2207-float-epsilon.apl",
+    "summary": "مثال 2207 — مقارنة الأعداد العشرية"
+  },
+  {
+    "number": "2208",
+    "name": "The next given weekday",
+    "file": "2208-next-weekday.apl",
+    "summary": "مثال 2208 — التاريخ الجاي ليوم معين"
+  },
+  {
+    "number": "2209",
+    "name": "Days left in the year",
+    "file": "2209-days-to-year-end.apl",
+    "summary": "مثال 2209 — الأيام الباقية في السنة"
+  },
+  {
+    "number": "2210",
+    "name": "Week number of the year",
+    "file": "2210-week-number.apl",
+    "summary": "مثال 2210 — رقم الأسبوع في السنة"
+  },
+  {
+    "number": "2211",
+    "name": "Is the date a weekend?",
+    "file": "2211-is-weekend.apl",
+    "summary": "مثال 2211 — هل اليوم في الأجازة؟"
+  },
+  {
+    "number": "2212",
+    "name": "Generating a range of dates",
+    "file": "2212-date-range.apl",
+    "summary": "مثال 2212 — توليد نطاق تواريخ"
+  },
+  {
+    "number": "2213",
+    "name": "Sorting a dictionary by its values",
+    "file": "2213-sort-dict-value.apl",
+    "summary": "مثال 2213 — ترتيب قاموس بقيمه"
+  },
+  {
+    "number": "2214",
+    "name": "Flattening a nested list",
+    "file": "2214-deep-flatten.apl",
+    "summary": "مثال 2214 — تسطيح قائمة متداخلة"
+  },
+  {
+    "number": "2215",
+    "name": "A dictionary from two lists",
+    "file": "2215-zip-dict.apl",
+    "summary": "مثال 2215 — قاموس من قائمتين"
+  },
+  {
+    "number": "2216",
+    "name": "Removing empty values",
+    "file": "2216-remove-none.apl",
+    "summary": "مثال 2216 — شيل القيم الفاضية"
+  },
+  {
+    "number": "2217",
+    "name": "Reading time of a text",
+    "file": "2217-reading-time.apl",
+    "summary": "مثال 2217 — زمن قراءة النص"
+  },
+  {
+    "number": "2218",
+    "name": "Checking an email's shape",
+    "file": "2218-validate-email.apl",
+    "summary": "مثال 2218 — فحص شكل الإيميل"
   }
 ]
