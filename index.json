@@ -16170,6 +16170,30 @@
     "summary": "مثال 2695 — سعر الانتظار"
   },
   {
+    "number": "2696",
+    "name": "Renewal reminder",
+    "file": "2696-subscription-renewal.apl",
+    "summary": "مثال 2696 — تجديد الاشتراك"
+  },
+  {
+    "number": "2697",
+    "name": "Loyalty points",
+    "file": "2697-loyalty-points.apl",
+    "summary": "مثال 2697 — نقاط الولاء"
+  },
+  {
+    "number": "2698",
+    "name": "A gift card balance",
+    "file": "2698-gift-card-balance.apl",
+    "summary": "مثال 2698 — رصيد كارت الهدية"
+  },
+  {
+    "number": "2699",
+    "name": "Approving a refund",
+    "file": "2699-refund-approval.apl",
+    "summary": "مثال 2699 — اعتماد الاسترجاع"
+  },
+  {
     "number": "2700",
     "name": "Flagging a suspicious order",
     "file": "2700-fraud-flag.apl",
