@@ -14968,5 +14968,245 @@
     "name": "Reorder point",
     "file": "2495-reorder-point.apl",
     "summary": "مثال 2495 — نقطة إعادة الطلب"
+  },
+  {
+    "number": "2496",
+    "name": "Exception with ghayr and siwa",
+    "file": "2496-istithnaa-ghayr.apl",
+    "summary": "مثال 2496 — الاستثناء بغير وسوى"
+  },
+  {
+    "number": "2497",
+    "name": "Calling a proper name",
+    "file": "2497-munada-alam.apl",
+    "summary": "مثال 2497 — نداء العلم"
+  },
+  {
+    "number": "2498",
+    "name": "Imperative verb-nouns",
+    "file": "2498-ism-fil-amr.apl",
+    "summary": "مثال 2498 — اسم فعل الأمر"
+  },
+  {
+    "number": "2499",
+    "name": "Jussive conditional particles",
+    "file": "2499-shart-jazima.apl",
+    "summary": "مثال 2499 — أدوات الشرط الجازمة"
+  },
+  {
+    "number": "2500",
+    "name": "The surprise idha",
+    "file": "2500-idha-fujaiya.apl",
+    "summary": "مثال 2500 — إذا الفجائية"
+  },
+  {
+    "number": "2501",
+    "name": "The circumstantial waw",
+    "file": "2501-waw-haliya.apl",
+    "summary": "مثال 2501 — الواو الحالية"
+  },
+  {
+    "number": "2502",
+    "name": "The causal faa",
+    "file": "2502-faa-sababiya.apl",
+    "summary": "مثال 2502 — الفاء السببية"
+  },
+  {
+    "number": "2503",
+    "name": "The lam of denial",
+    "file": "2503-lam-juhud.apl",
+    "summary": "مثال 2503 — لام الجحود"
+  },
+  {
+    "number": "2504",
+    "name": "The lam of consequence",
+    "file": "2504-lam-aqiba.apl",
+    "summary": "مثال 2504 — لام العاقبة"
+  },
+  {
+    "number": "2505",
+    "name": "The restraining ma",
+    "file": "2505-ma-kafa.apl",
+    "summary": "مثال 2505 — ما الكافة"
+  },
+  {
+    "number": "2506",
+    "name": "Restriction with innama",
+    "file": "2506-innama.apl",
+    "summary": "مثال 2506 — إنما للحصر"
+  },
+  {
+    "number": "2507",
+    "name": "Contrast with lakin",
+    "file": "2507-lakin.apl",
+    "summary": "مثال 2507 — لكن للاستدراك"
+  },
+  {
+    "number": "2508",
+    "name": "The nun of emphasis",
+    "file": "2508-nun-tawkid.apl",
+    "summary": "مثال 2508 — نون التوكيد"
+  },
+  {
+    "number": "2509",
+    "name": "The feminine plural nun",
+    "file": "2509-nun-niswa.apl",
+    "summary": "مثال 2509 — نون النسوة"
+  },
+  {
+    "number": "2510",
+    "name": "The dual alif",
+    "file": "2510-alif-ithnayn.apl",
+    "summary": "مثال 2510 — ألف الاثنين"
+  },
+  {
+    "number": "2511",
+    "name": "The plural waw",
+    "file": "2511-waw-jamaa.apl",
+    "summary": "مثال 2511 — واو الجماعة"
+  },
+  {
+    "number": "2512",
+    "name": "The feminine address yaa",
+    "file": "2512-yaa-mukhataba.apl",
+    "summary": "مثال 2512 — ياء المخاطبة"
+  },
+  {
+    "number": "2513",
+    "name": "The pronoun of the affair",
+    "file": "2513-damir-shan.apl",
+    "summary": "مثال 2513 — ضمير الشأن"
+  },
+  {
+    "number": "2514",
+    "name": "The parenthetical clause",
+    "file": "2514-jumla-mutarida.apl",
+    "summary": "مثال 2514 — الجملة المعترضة"
+  },
+  {
+    "number": "2515",
+    "name": "Ellipsis and reconstruction",
+    "file": "2515-hadf-taqdir.apl",
+    "summary": "مثال 2515 — الحذف والتقدير"
+  },
+  {
+    "number": "2516",
+    "name": "The resumptive waw",
+    "file": "2516-waw-istinayf.apl",
+    "summary": "مثال 2516 — الواو الاستئنافية"
+  },
+  {
+    "number": "2517",
+    "name": "Cost per portion",
+    "file": "2517-recipe-cost.apl",
+    "summary": "مثال 2517 — تكلفة الحصة"
+  },
+  {
+    "number": "2518",
+    "name": "Menu pricing",
+    "file": "2518-menu-pricing.apl",
+    "summary": "مثال 2518 — تسعير قائمة الطعام"
+  },
+  {
+    "number": "2519",
+    "name": "Table turnover",
+    "file": "2519-table-turnover.apl",
+    "summary": "مثال 2519 — دوران الطاولات"
+  },
+  {
+    "number": "2520",
+    "name": "Staffing plan",
+    "file": "2520-staffing-plan.apl",
+    "summary": "مثال 2520 — خطة العمالة"
+  },
+  {
+    "number": "2521",
+    "name": "Shift coverage",
+    "file": "2521-shift-coverage.apl",
+    "summary": "مثال 2521 — تغطية الورديات"
+  },
+  {
+    "number": "2522",
+    "name": "The order queue",
+    "file": "2522-order-queue.apl",
+    "summary": "مثال 2522 — طابور الطلبات"
+  },
+  {
+    "number": "2523",
+    "name": "The prep list",
+    "file": "2523-prep-list.apl",
+    "summary": "مثال 2523 — قايمة التحضير"
+  },
+  {
+    "number": "2524",
+    "name": "Delivery batching",
+    "file": "2524-delivery-batching.apl",
+    "summary": "مثال 2524 — تجميع التوصيل"
+  },
+  {
+    "number": "2525",
+    "name": "Booking conflicts",
+    "file": "2525-booking-conflicts.apl",
+    "summary": "مثال 2525 — تعارض الحجوزات"
+  },
+  {
+    "number": "2526",
+    "name": "Inventory count",
+    "file": "2526-inventory-count.apl",
+    "summary": "مثال 2526 — جرد المخزون"
+  },
+  {
+    "number": "2527",
+    "name": "Supplier lead time",
+    "file": "2527-supplier-lead-time.apl",
+    "summary": "مثال 2527 — مدة التوريد"
+  },
+  {
+    "number": "2528",
+    "name": "A purchase order",
+    "file": "2528-purchase-order.apl",
+    "summary": "مثال 2528 — أمر شراء"
+  },
+  {
+    "number": "2529",
+    "name": "Receiving goods",
+    "file": "2529-goods-receipt.apl",
+    "summary": "مثال 2529 — استلام بضاعة"
+  },
+  {
+    "number": "2530",
+    "name": "Transferring stock",
+    "file": "2530-stock-transfer.apl",
+    "summary": "مثال 2530 — نقل بين المخازن"
+  },
+  {
+    "number": "2531",
+    "name": "Expiry check",
+    "file": "2531-expiry-check.apl",
+    "summary": "مثال 2531 — فحص الصلاحية"
+  },
+  {
+    "number": "2532",
+    "name": "Batch numbers",
+    "file": "2532-batch-number.apl",
+    "summary": "مثال 2532 — رقم الدفعة"
+  },
+  {
+    "number": "2533",
+    "name": "Shelf life",
+    "file": "2533-shelf-life.apl",
+    "summary": "مثال 2533 — مدة الصلاحية"
+  },
+  {
+    "number": "2534",
+    "name": "Waste log",
+    "file": "2534-waste-log.apl",
+    "summary": "مثال 2534 — سجل الهالك"
+  },
+  {
+    "number": "2535",
+    "name": "A price tag",
+    "file": "2535-price-tag.apl",
+    "summary": "مثال 2535 — بطاقة سعر"
   }
 ]
