@@ -15688,5 +15688,245 @@
     "name": "Queue priority",
     "file": "2615-queue-priority.apl",
     "summary": "مثال 2615 — أولوية الطابور"
+  },
+  {
+    "number": "2616",
+    "name": "What an insurance claim pays",
+    "file": "2616-claim-payout.apl",
+    "summary": "مثال 2616 — تعويض المطالبة"
+  },
+  {
+    "number": "2617",
+    "name": "A car insurance premium",
+    "file": "2617-car-premium.apl",
+    "summary": "مثال 2617 — قسط التأمين على العربية"
+  },
+  {
+    "number": "2618",
+    "name": "Cancelling a booking",
+    "file": "2618-cancellation-fee.apl",
+    "summary": "مثال 2618 — رسوم إلغاء الحجز"
+  },
+  {
+    "number": "2619",
+    "name": "A no-show charge",
+    "file": "2619-no-show.apl",
+    "summary": "مثال 2619 — عدم الحضور في الفندق"
+  },
+  {
+    "number": "2620",
+    "name": "Ordering a pick list",
+    "file": "2620-pick-order.apl",
+    "summary": "مثال 2620 — ترتيب قايمة الالتقاط"
+  },
+  {
+    "number": "2621",
+    "name": "Fitting a pallet",
+    "file": "2621-pallet-fit.apl",
+    "summary": "مثال 2621 — حمولة الطبليّة"
+  },
+  {
+    "number": "2622",
+    "name": "Service level in a call centre",
+    "file": "2622-service-level.apl",
+    "summary": "مثال 2622 — مستوى الخدمة"
+  },
+  {
+    "number": "2623",
+    "name": "Tickets past their response time",
+    "file": "2623-response-breach.apl",
+    "summary": "مثال 2623 — تذاكر عدّت المدة"
+  },
+  {
+    "number": "2624",
+    "name": "An overdue fine",
+    "file": "2624-overdue-fine.apl",
+    "summary": "مثال 2624 — غرامة التأخير"
+  },
+  {
+    "number": "2625",
+    "name": "The reservation queue",
+    "file": "2625-reservation-queue.apl",
+    "summary": "مثال 2625 — طابور الحجز"
+  },
+  {
+    "number": "2626",
+    "name": "Booking a court",
+    "file": "2626-court-booking.apl",
+    "summary": "مثال 2626 — حجز الملعب"
+  },
+  {
+    "number": "2627",
+    "name": "Return authorisation",
+    "file": "2627-return-authorization.apl",
+    "summary": "مثال 2627 — تصريح الاسترجاع"
+  },
+  {
+    "number": "2628",
+    "name": "Refunding the shipping",
+    "file": "2628-refund-shipping.apl",
+    "summary": "مثال 2628 — استرجاع الشحن"
+  },
+  {
+    "number": "2629",
+    "name": "A water bill",
+    "file": "2629-water-bill.apl",
+    "summary": "مثال 2629 — فاتورة المياه"
+  },
+  {
+    "number": "2630",
+    "name": "Cylinder exchange",
+    "file": "2630-cylinder-exchange.apl",
+    "summary": "مثال 2630 — استبدال الأنابيب"
+  },
+  {
+    "number": "2631",
+    "name": "Assigning invigilators",
+    "file": "2631-invigilator-assignment.apl",
+    "summary": "مثال 2631 — توزيع المراقبين"
+  },
+  {
+    "number": "2632",
+    "name": "Passing with compensation",
+    "file": "2632-pass-compensation.apl",
+    "summary": "مثال 2632 — النجاح بالتعويض"
+  },
+  {
+    "number": "2633",
+    "name": "End of probation",
+    "file": "2633-probation-end.apl",
+    "summary": "مثال 2633 — نهاية فترة الاختبار"
+  },
+  {
+    "number": "2634",
+    "name": "Carrying leave over",
+    "file": "2634-leave-carryover.apl",
+    "summary": "مثال 2634 — ترحيل الإجازات"
+  },
+  {
+    "number": "2635",
+    "name": "The three-quote rule",
+    "file": "2635-three-quotes.apl",
+    "summary": "مثال 2635 — قاعدة التلات عروض"
+  },
+  {
+    "number": "2636",
+    "name": "Substituting when a drug is out of stock",
+    "file": "2636-pharmacy-substitute.apl",
+    "summary": "مثال 2636 — البديل عند نقص الدواء"
+  },
+  {
+    "number": "2637",
+    "name": "Allocating beds",
+    "file": "2637-bed-allocation.apl",
+    "summary": "مثال 2637 — توزيع الأسرّة"
+  },
+  {
+    "number": "2638",
+    "name": "Rejecting a lab sample",
+    "file": "2638-sample-rejection.apl",
+    "summary": "مثال 2638 — رفض العينة"
+  },
+  {
+    "number": "2639",
+    "name": "Parent meeting slots",
+    "file": "2639-meeting-slots.apl",
+    "summary": "مثال 2639 — مواعيد مقابلة أولياء الأمور"
+  },
+  {
+    "number": "2640",
+    "name": "Counting exam papers",
+    "file": "2640-paper-count.apl",
+    "summary": "مثال 2640 — عدد أوراق الامتحان"
+  },
+  {
+    "number": "2641",
+    "name": "End-of-day cash reconciliation",
+    "file": "2641-cash-reconciliation.apl",
+    "summary": "مثال 2641 — تسوية الكاش"
+  },
+  {
+    "number": "2642",
+    "name": "Shrinkage",
+    "file": "2642-shrinkage.apl",
+    "summary": "مثال 2642 — نسبة الفاقد"
+  },
+  {
+    "number": "2643",
+    "name": "Cycle count sample size",
+    "file": "2643-cycle-count.apl",
+    "summary": "مثال 2643 — عينة الجرد الدوري"
+  },
+  {
+    "number": "2644",
+    "name": "Is the address complete",
+    "file": "2644-address-complete.apl",
+    "summary": "مثال 2644 — اكتمال العنوان"
+  },
+  {
+    "number": "2645",
+    "name": "A policy lapse",
+    "file": "2645-policy-lapse.apl",
+    "summary": "مثال 2645 — سقوط الوثيقة"
+  },
+  {
+    "number": "2646",
+    "name": "Instalments with a fee",
+    "file": "2646-installment-plan.apl",
+    "summary": "مثال 2646 — تقسيط مشتريات"
+  },
+  {
+    "number": "2647",
+    "name": "Settling a loan early",
+    "file": "2647-early-settlement.apl",
+    "summary": "مثال 2647 — السداد المعجل"
+  },
+  {
+    "number": "2648",
+    "name": "Prepaid top-up validity",
+    "file": "2648-prepaid-validity.apl",
+    "summary": "مثال 2648 — صلاحية شحن العداد"
+  },
+  {
+    "number": "2649",
+    "name": "Data overage",
+    "file": "2649-data-overage.apl",
+    "summary": "مثال 2649 — تجاوز الباقة"
+  },
+  {
+    "number": "2650",
+    "name": "Roaming package or pay per MB",
+    "file": "2650-roaming-compare.apl",
+    "summary": "مثال 2650 — مقارنة التجوال"
+  },
+  {
+    "number": "2651",
+    "name": "Visa processing time",
+    "file": "2651-visa-processing.apl",
+    "summary": "مثال 2651 — مدة التأشيرة"
+  },
+  {
+    "number": "2652",
+    "name": "Baggage allowance",
+    "file": "2652-baggage-fee.apl",
+    "summary": "مثال 2652 — وزن الشنطة"
+  },
+  {
+    "number": "2653",
+    "name": "Splitting a restaurant bill",
+    "file": "2653-bill-split.apl",
+    "summary": "مثال 2653 — تقسيم الفاتورة"
+  },
+  {
+    "number": "2654",
+    "name": "The wait at the door",
+    "file": "2654-wait-estimate.apl",
+    "summary": "مثال 2654 — تقدير الانتظار على الباب"
+  },
+  {
+    "number": "2655",
+    "name": "A late-delivery penalty",
+    "file": "2655-contract-penalty.apl",
+    "summary": "مثال 2655 — غرامة التأخير في العقد"
   }
 ]
