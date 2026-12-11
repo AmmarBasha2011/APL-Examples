@@ -14728,5 +14728,245 @@
     "name": "Weekly meal plan",
     "file": "2455-week-meal-plan.apl",
     "summary": "مثال 2455 — خطة أكل الأسبوع"
+  },
+  {
+    "number": "2456",
+    "name": "The occupied verb",
+    "file": "2456-ishtighal.apl",
+    "summary": "مثال 2456 — الاشتغال"
+  },
+  {
+    "number": "2457",
+    "name": "Competing verbs",
+    "file": "2457-tanazu.apl",
+    "summary": "مثال 2457 — التنازع"
+  },
+  {
+    "number": "2458",
+    "name": "Oaths",
+    "file": "2458-qasam.apl",
+    "summary": "مثال 2458 — أسلوب القسم"
+  },
+  {
+    "number": "2459",
+    "name": "Rhetorical questioning",
+    "file": "2459-inkari.apl",
+    "summary": "مثال 2459 — الاستفهام الإنكاري"
+  },
+  {
+    "number": "2460",
+    "name": "Wishing with layta",
+    "file": "2460-tamanni.apl",
+    "summary": "مثال 2460 — التمني"
+  },
+  {
+    "number": "2461",
+    "name": "Hoping with laalla",
+    "file": "2461-tarajji.apl",
+    "summary": "مثال 2461 — الترجي"
+  },
+  {
+    "number": "2462",
+    "name": "Verbs of assumption",
+    "file": "2462-zann.apl",
+    "summary": "مثال 2462 — ظن وأخواتها"
+  },
+  {
+    "number": "2463",
+    "name": "The protecting nun",
+    "file": "2463-nun-wiqaya.apl",
+    "summary": "مثال 2463 — نون الوقاية"
+  },
+  {
+    "number": "2464",
+    "name": "The first person yaa",
+    "file": "2464-yaa-mutakallim.apl",
+    "summary": "مثال 2464 — ياء المتكلم"
+  },
+  {
+    "number": "2465",
+    "name": "Pausing on taa",
+    "file": "2465-waqf-taa.apl",
+    "summary": "مثال 2465 — الوقف على التاء"
+  },
+  {
+    "number": "2466",
+    "name": "Starting with an indefinite noun",
+    "file": "2466-ibtida-nakira.apl",
+    "summary": "مثال 2466 — الابتداء بالنكرة"
+  },
+  {
+    "number": "2467",
+    "name": "Quoting speech",
+    "file": "2467-hikaya.apl",
+    "summary": "مثال 2467 — الحكاية"
+  },
+  {
+    "number": "2468",
+    "name": "Indeclinable adverbs",
+    "file": "2468-duruf-mabniya.apl",
+    "summary": "مثال 2468 — الظروف المبنية"
+  },
+  {
+    "number": "2469",
+    "name": "Indeclinable nouns",
+    "file": "2469-asma-mabniya.apl",
+    "summary": "مثال 2469 — الأسماء المبنية"
+  },
+  {
+    "number": "2470",
+    "name": "Indeclinable verbs",
+    "file": "2470-fil-mabni.apl",
+    "summary": "مثال 2470 — الأفعال المبنية"
+  },
+  {
+    "number": "2471",
+    "name": "Estimated case marking",
+    "file": "2471-itirab-taqdiri.apl",
+    "summary": "مثال 2471 — الإعراب التقديري"
+  },
+  {
+    "number": "2472",
+    "name": "The shortened noun",
+    "file": "2472-maqsura.apl",
+    "summary": "مثال 2472 — الاسم المقصور"
+  },
+  {
+    "number": "2473",
+    "name": "The defective noun",
+    "file": "2473-manqus.apl",
+    "summary": "مثال 2473 — الاسم المنقوص"
+  },
+  {
+    "number": "2474",
+    "name": "The extended noun",
+    "file": "2474-mamdud.apl",
+    "summary": "مثال 2474 — الاسم الممدود"
+  },
+  {
+    "number": "2475",
+    "name": "The doubled verb",
+    "file": "2475-mudaaf.apl",
+    "summary": "مثال 2475 — الفعل المضعف"
+  },
+  {
+    "number": "2476",
+    "name": "Intransitive and transitive verbs",
+    "file": "2476-lazim-mutaaddi.apl",
+    "summary": "مثال 2476 — اللازم والمتعدي"
+  },
+  {
+    "number": "2477",
+    "name": "Summarising a bank statement",
+    "file": "2477-bank-statement.apl",
+    "summary": "مثال 2477 — ملخص كشف حساب"
+  },
+  {
+    "number": "2478",
+    "name": "A freelance invoice",
+    "file": "2478-freelance-invoice.apl",
+    "summary": "مثال 2478 — فاتورة عمل حر"
+  },
+  {
+    "number": "2479",
+    "name": "Hourly rate from a salary",
+    "file": "2479-hourly-rate.apl",
+    "summary": "مثال 2479 — سعر الساعة من الراتب"
+  },
+  {
+    "number": "2480",
+    "name": "Project milestones",
+    "file": "2480-milestone.apl",
+    "summary": "مثال 2480 — مراحل مشروع"
+  },
+  {
+    "number": "2481",
+    "name": "Tracking client payments",
+    "file": "2481-client-payment.apl",
+    "summary": "مثال 2481 — متابعة دفعات العملاء"
+  },
+  {
+    "number": "2482",
+    "name": "Calculating a refund",
+    "file": "2482-refund.apl",
+    "summary": "مثال 2482 — حساب الاسترداد"
+  },
+  {
+    "number": "2483",
+    "name": "Stacking coupons",
+    "file": "2483-coupon-stacking.apl",
+    "summary": "مثال 2483 — كوبونات متراكبة"
+  },
+  {
+    "number": "2484",
+    "name": "Loyalty tiers",
+    "file": "2484-loyalty-tier.apl",
+    "summary": "مثال 2484 — مستوى الولاء"
+  },
+  {
+    "number": "2485",
+    "name": "Referral bonuses",
+    "file": "2485-referral-bonus.apl",
+    "summary": "مثال 2485 — مكافأة الإحالة"
+  },
+  {
+    "number": "2486",
+    "name": "Pausing a subscription",
+    "file": "2486-subscription-pause.apl",
+    "summary": "مثال 2486 — إيقاف اشتراك مؤقت"
+  },
+  {
+    "number": "2487",
+    "name": "Churn rate",
+    "file": "2487-churn-rate.apl",
+    "summary": "مثال 2487 — نسبة الفقد"
+  },
+  {
+    "number": "2488",
+    "name": "Monthly recurring revenue",
+    "file": "2488-mrr.apl",
+    "summary": "مثال 2488 — الإيراد الشهري المتكرر"
+  },
+  {
+    "number": "2489",
+    "name": "Monthly transport cost",
+    "file": "2489-transport-cost.apl",
+    "summary": "مثال 2489 — تكلفة المواصلات الشهرية"
+  },
+  {
+    "number": "2490",
+    "name": "Route length for deliveries",
+    "file": "2490-delivery-route.apl",
+    "summary": "مثال 2490 — طول خط التوصيل"
+  },
+  {
+    "number": "2491",
+    "name": "Warehouse slots",
+    "file": "2491-warehouse-slots.apl",
+    "summary": "مثال 2491 — أماكن المخزن"
+  },
+  {
+    "number": "2492",
+    "name": "Barcode check digit",
+    "file": "2492-barcode-check.apl",
+    "summary": "مثال 2492 — فحص باركود"
+  },
+  {
+    "number": "2493",
+    "name": "Invoice numbering",
+    "file": "2493-invoice-numbering.apl",
+    "summary": "مثال 2493 — ترقيم الفواتير"
+  },
+  {
+    "number": "2494",
+    "name": "Verifying a receipt",
+    "file": "2494-receipt-verify.apl",
+    "summary": "مثال 2494 — التحقق من إيصال"
+  },
+  {
+    "number": "2495",
+    "name": "Reorder point",
+    "file": "2495-reorder-point.apl",
+    "summary": "مثال 2495 — نقطة إعادة الطلب"
   }
 ]
