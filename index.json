@@ -17848,5 +17848,155 @@
     "name": "Negotiating payment terms",
     "file": "2975-payment-terms-negotiation.apl",
     "summary": "مثال 2975 — تفاوض مدة السداد"
+  },
+  {
+    "number": "2976",
+    "name": "Round-robin fixtures",
+    "file": "2976-round-robin.apl",
+    "summary": "مثال 2976 — مباريات الدوري"
+  },
+  {
+    "number": "2977",
+    "name": "A rain decision",
+    "file": "2977-rain-decision.apl",
+    "summary": "مثال 2977 — قرار المطر"
+  },
+  {
+    "number": "2978",
+    "name": "Heat breaks",
+    "file": "2978-heat-break.apl",
+    "summary": "مثال 2978 — راحة الحرارة"
+  },
+  {
+    "number": "2979",
+    "name": "Recycling rate",
+    "file": "2979-recycling-rate.apl",
+    "summary": "مثال 2979 — نسبة إعادة التدوير"
+  },
+  {
+    "number": "2980",
+    "name": "Energy intensity",
+    "file": "2980-energy-intensity.apl",
+    "summary": "مثال 2980 — كثافة الطاقة"
+  },
+  {
+    "number": "2981",
+    "name": "Night-time leak check",
+    "file": "2981-leak-baseline.apl",
+    "summary": "مثال 2981 — كشف التسريب بالاستهلاك الليلي"
+  },
+  {
+    "number": "2982",
+    "name": "Ramp slope",
+    "file": "2982-ramp-slope.apl",
+    "summary": "مثال 2982 — ميل المنحدر"
+  },
+  {
+    "number": "2983",
+    "name": "Lift capacity",
+    "file": "2983-lift-capacity.apl",
+    "summary": "مثال 2983 — سعة المصعد"
+  },
+  {
+    "number": "2984",
+    "name": "Required parking",
+    "file": "2984-parking-required.apl",
+    "summary": "مثال 2984 — أماكن الانتظار المطلوبة"
+  },
+  {
+    "number": "2985",
+    "name": "Fire drill due date",
+    "file": "2985-fire-drill-due.apl",
+    "summary": "مثال 2985 — موعد تجربة الإخلاء"
+  },
+  {
+    "number": "2986",
+    "name": "Exit width",
+    "file": "2986-exit-width.apl",
+    "summary": "مثال 2986 — عرض مخرج الطوارئ"
+  },
+  {
+    "number": "2987",
+    "name": "First aiders needed",
+    "file": "2987-first-aid-ratio.apl",
+    "summary": "مثال 2987 — نسبة المسعفين"
+  },
+  {
+    "number": "2988",
+    "name": "Blood donation interval",
+    "file": "2988-donation-interval.apl",
+    "summary": "مثال 2988 — فترة التبرع بالدم"
+  },
+  {
+    "number": "2989",
+    "name": "A vaccination campaign target",
+    "file": "2989-vaccination-target.apl",
+    "summary": "مثال 2989 — هدف حملة التطعيم"
+  },
+  {
+    "number": "2990",
+    "name": "No-show rate",
+    "file": "2990-noshow-rate.apl",
+    "summary": "مثال 2990 — نسبة عدم الحضور"
+  },
+  {
+    "number": "2991",
+    "name": "Invigilation ratio",
+    "file": "2991-invigilation-ratio.apl",
+    "summary": "مثال 2991 — نسبة المراقبة"
+  },
+  {
+    "number": "2992",
+    "name": "Shelf capacity",
+    "file": "2992-shelf-capacity.apl",
+    "summary": "مثال 2992 — سعة الرف"
+  },
+  {
+    "number": "2993",
+    "name": "Humidity in a gallery",
+    "file": "2993-humidity-range.apl",
+    "summary": "مثال 2993 — رطوبة قاعة العرض"
+  },
+  {
+    "number": "2994",
+    "name": "Archive temperature",
+    "file": "2994-archive-temperature.apl",
+    "summary": "مثال 2994 — حرارة الأرشيف"
+  },
+  {
+    "number": "2995",
+    "name": "A certified translation",
+    "file": "2995-certified-translation.apl",
+    "summary": "مثال 2995 — صلاحية الترجمة المعتمدة"
+  },
+  {
+    "number": "2996",
+    "name": "Apostille checklist",
+    "file": "2996-apostille-check.apl",
+    "summary": "مثال 2996 — فحص التصديق"
+  },
+  {
+    "number": "2997",
+    "name": "A late bid",
+    "file": "2997-late-bid.apl",
+    "summary": "مثال 2997 — عرض متأخر"
+  },
+  {
+    "number": "2998",
+    "name": "A bid bond",
+    "file": "2998-bid-bond.apl",
+    "summary": "مثال 2998 — ضمان العطاء"
+  },
+  {
+    "number": "2999",
+    "name": "A performance bond",
+    "file": "2999-performance-bond.apl",
+    "summary": "مثال 2999 — ضمان التنفيذ"
+  },
+  {
+    "number": "3000",
+    "name": "Closing out a contract",
+    "file": "3000-closeout-checklist.apl",
+    "summary": "مثال 3000 — قايمة إقفال العقد"
   }
 ]
