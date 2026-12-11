@@ -16888,5 +16888,245 @@
     "name": "Interlibrary loan fee",
     "file": "2815-ill-fee.apl",
     "summary": "مثال 2815 — رسوم الإعارة بين المكتبات"
+  },
+  {
+    "number": "2816",
+    "name": "Pausing a subscription",
+    "file": "2816-subscription-pause.apl",
+    "summary": "مثال 2816 — إيقاف الاشتراك مؤقتًا"
+  },
+  {
+    "number": "2817",
+    "name": "Trial conversion",
+    "file": "2817-trial-conversion.apl",
+    "summary": "مثال 2817 — تحويل التجربة"
+  },
+  {
+    "number": "2818",
+    "name": "Monthly churn",
+    "file": "2818-churn-check.apl",
+    "summary": "مثال 2818 — إلغاءات الشهر"
+  },
+  {
+    "number": "2819",
+    "name": "Invoice reminders",
+    "file": "2819-invoice-reminder.apl",
+    "summary": "مثال 2819 — تذكير الفاتورة"
+  },
+  {
+    "number": "2820",
+    "name": "A late payment fee",
+    "file": "2820-late-fee.apl",
+    "summary": "مثال 2820 — غرامة التأخير على العميل"
+  },
+  {
+    "number": "2821",
+    "name": "Approving a discount",
+    "file": "2821-discount-approval.apl",
+    "summary": "مثال 2821 — اعتماد الخصم"
+  },
+  {
+    "number": "2822",
+    "name": "Following up a quotation",
+    "file": "2822-quote-followup.apl",
+    "summary": "مثال 2822 — متابعة العرض"
+  },
+  {
+    "number": "2823",
+    "name": "Scoring a lead",
+    "file": "2823-lead-score.apl",
+    "summary": "مثال 2823 — تقييم العميل المحتمل"
+  },
+  {
+    "number": "2824",
+    "name": "Pipeline value",
+    "file": "2824-pipeline-value.apl",
+    "summary": "مثال 2824 — قيمة خط المبيعات"
+  },
+  {
+    "number": "2825",
+    "name": "Splitting territories",
+    "file": "2825-territory-split.apl",
+    "summary": "مثال 2825 — توزيع المناطق"
+  },
+  {
+    "number": "2826",
+    "name": "Sales commission",
+    "file": "2826-commission.apl",
+    "summary": "مثال 2826 — عمولة المبيعات"
+  },
+  {
+    "number": "2827",
+    "name": "Progress to target",
+    "file": "2827-target-progress.apl",
+    "summary": "مثال 2827 — التقدم للهدف"
+  },
+  {
+    "number": "2828",
+    "name": "A customer visit",
+    "file": "2828-customer-visit.apl",
+    "summary": "مثال 2828 — زيارة العميل"
+  },
+  {
+    "number": "2829",
+    "name": "Renewing customer contracts",
+    "file": "2829-contract-renewal-sales.apl",
+    "summary": "مثال 2829 — تجديد عقود العملاء"
+  },
+  {
+    "number": "2830",
+    "name": "Upsell opportunity",
+    "file": "2830-upsell-check.apl",
+    "summary": "مثال 2830 — فرصة البيع الإضافي"
+  },
+  {
+    "number": "2831",
+    "name": "Refund policy check",
+    "file": "2831-refund-policy-check.apl",
+    "summary": "مثال 2831 — سياسة الاسترجاع"
+  },
+  {
+    "number": "2832",
+    "name": "An escalation matrix",
+    "file": "2832-escalation-matrix.apl",
+    "summary": "مثال 2832 — مصفوفة التصعيد"
+  },
+  {
+    "number": "2833",
+    "name": "Service credits",
+    "file": "2833-sla-credit.apl",
+    "summary": "مثال 2833 — رصيد الخدمة"
+  },
+  {
+    "number": "2834",
+    "name": "A maintenance window",
+    "file": "2834-maintenance-window.apl",
+    "summary": "مثال 2834 — نافذة الصيانة"
+  },
+  {
+    "number": "2835",
+    "name": "Backup check",
+    "file": "2835-backup-check.apl",
+    "summary": "مثال 2835 — فحص النسخ الاحتياطي"
+  },
+  {
+    "number": "2836",
+    "name": "Password reset SLA",
+    "file": "2836-password-reset-sla.apl",
+    "summary": "مثال 2836 — مدة إعادة تعيين كلمة السر"
+  },
+  {
+    "number": "2837",
+    "name": "Quarterly access review",
+    "file": "2837-access-review.apl",
+    "summary": "مثال 2837 — مراجعة الصلاحيات"
+  },
+  {
+    "number": "2838",
+    "name": "Incident severity",
+    "file": "2838-incident-severity.apl",
+    "summary": "مثال 2838 — تصنيف الحادث"
+  },
+  {
+    "number": "2839",
+    "name": "Postmortem due date",
+    "file": "2839-postmortem-due.apl",
+    "summary": "مثال 2839 — موعد تقرير الحادث"
+  },
+  {
+    "number": "2840",
+    "name": "Change freeze",
+    "file": "2840-change-freeze.apl",
+    "summary": "مثال 2840 — تجميد التغييرات"
+  },
+  {
+    "number": "2841",
+    "name": "Release notes completeness",
+    "file": "2841-release-notes.apl",
+    "summary": "مثال 2841 — اكتمال ملاحظات الإصدار"
+  },
+  {
+    "number": "2842",
+    "name": "Bug triage",
+    "file": "2842-bug-triage.apl",
+    "summary": "مثال 2842 — فرز الأخطاء"
+  },
+  {
+    "number": "2843",
+    "name": "Routing tickets by language",
+    "file": "2843-language-routing.apl",
+    "summary": "مثال 2843 — توجيه التذاكر باللغة"
+  },
+  {
+    "number": "2844",
+    "name": "Stale knowledge base articles",
+    "file": "2844-kb-staleness.apl",
+    "summary": "مثال 2844 — قدم مقالات المساعدة"
+  },
+  {
+    "number": "2845",
+    "name": "Keeping the runbook current",
+    "file": "2845-doc-freshness.apl",
+    "summary": "مثال 2845 — تحديث دليل التشغيل"
+  },
+  {
+    "number": "2846",
+    "name": "Vendor contract expiry",
+    "file": "2846-vendor-expiry.apl",
+    "summary": "مثال 2846 — انتهاء عقد مورد"
+  },
+  {
+    "number": "2847",
+    "name": "Licence count",
+    "file": "2847-licence-count.apl",
+    "summary": "مثال 2847 — عدد تراخيص البرنامج"
+  },
+  {
+    "number": "2848",
+    "name": "Licence renewal",
+    "file": "2848-licence-renewal.apl",
+    "summary": "مثال 2848 — تجديد الترخيص"
+  },
+  {
+    "number": "2849",
+    "name": "Domain renewal",
+    "file": "2849-domain-renewal.apl",
+    "summary": "مثال 2849 — تجديد الدومين"
+  },
+  {
+    "number": "2850",
+    "name": "SSL certificate expiry",
+    "file": "2850-cert-expiry.apl",
+    "summary": "مثال 2850 — انتهاء شهادة SSL"
+  },
+  {
+    "number": "2851",
+    "name": "Rotating API keys",
+    "file": "2851-key-rotation.apl",
+    "summary": "مثال 2851 — تدوير المفاتيح"
+  },
+  {
+    "number": "2852",
+    "name": "Disk space alert",
+    "file": "2852-disk-threshold.apl",
+    "summary": "مثال 2852 — مساحة القرص"
+  },
+  {
+    "number": "2853",
+    "name": "Queue backlog",
+    "file": "2853-queue-backlog.apl",
+    "summary": "مثال 2853 — تراكم المهام"
+  },
+  {
+    "number": "2854",
+    "name": "A job running long",
+    "file": "2854-job-overrun.apl",
+    "summary": "مثال 2854 — تجاوز وقت المهمة"
+  },
+  {
+    "number": "2855",
+    "name": "Purging old data",
+    "file": "2855-retention-purge.apl",
+    "summary": "مثال 2855 — حذف البيانات القديمة"
   }
 ]
