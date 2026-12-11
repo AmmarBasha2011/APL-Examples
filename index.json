@@ -16648,5 +16648,245 @@
     "name": "Closing a till",
     "file": "2775-counter-close.apl",
     "summary": "مثال 2775 — تقفيل الكاشير"
+  },
+  {
+    "number": "2776",
+    "name": "Warranty claim validity",
+    "file": "2776-warranty-claim.apl",
+    "summary": "مثال 2776 — صلاحية الضمان"
+  },
+  {
+    "number": "2777",
+    "name": "Fitting a spare part",
+    "file": "2777-part-compatibility.apl",
+    "summary": "مثال 2777 — توافق قطعة الغيار"
+  },
+  {
+    "number": "2778",
+    "name": "Renewing a service contract",
+    "file": "2778-service-contract.apl",
+    "summary": "مثال 2778 — تجديد عقد الصيانة"
+  },
+  {
+    "number": "2779",
+    "name": "Ordering field visits",
+    "file": "2779-visit-route.apl",
+    "summary": "مثال 2779 — ترتيب زيارات الميدان"
+  },
+  {
+    "number": "2780",
+    "name": "Meter reading routes",
+    "file": "2780-meter-route.apl",
+    "summary": "مثال 2780 — مسار قراءة العدادات"
+  },
+  {
+    "number": "2781",
+    "name": "Ageing receivables",
+    "file": "2781-collection-aging.apl",
+    "summary": "مثال 2781 — أعمار الديون"
+  },
+  {
+    "number": "2782",
+    "name": "Legal fees",
+    "file": "2782-legal-fee.apl",
+    "summary": "مثال 2782 — أتعاب المحاماة"
+  },
+  {
+    "number": "2783",
+    "name": "Court fees",
+    "file": "2783-court-fee.apl",
+    "summary": "مثال 2783 — رسوم المحكمة"
+  },
+  {
+    "number": "2784",
+    "name": "An expert's fee",
+    "file": "2784-expert-fee.apl",
+    "summary": "مثال 2784 — أتعاب الخبير"
+  },
+  {
+    "number": "2785",
+    "name": "Splitting a settlement",
+    "file": "2785-mediation-split.apl",
+    "summary": "مثال 2785 — تقسيم الصلح"
+  },
+  {
+    "number": "2786",
+    "name": "An interview scorecard",
+    "file": "2786-interview-scorecard.apl",
+    "summary": "مثال 2786 — تقييم المقابلة"
+  },
+  {
+    "number": "2787",
+    "name": "References outstanding",
+    "file": "2787-reference-check.apl",
+    "summary": "مثال 2787 — مراجع لسه"
+  },
+  {
+    "number": "2788",
+    "name": "Offer expiry",
+    "file": "2788-offer-expiry.apl",
+    "summary": "مثال 2788 — صلاحية العرض الوظيفي"
+  },
+  {
+    "number": "2789",
+    "name": "Onboarding checklist",
+    "file": "2789-onboarding-check.apl",
+    "summary": "مثال 2789 — قايمة الاستقبال"
+  },
+  {
+    "number": "2790",
+    "name": "A training certificate",
+    "file": "2790-training-certificate.apl",
+    "summary": "مثال 2790 — شهادة التدريب"
+  },
+  {
+    "number": "2791",
+    "name": "Payroll filing deadline",
+    "file": "2791-payroll-filing.apl",
+    "summary": "مثال 2791 — موعد إقرار المرتبات"
+  },
+  {
+    "number": "2792",
+    "name": "The VAT return period",
+    "file": "2792-vat-period.apl",
+    "summary": "مثال 2792 — فترة الإقرار الضريبي"
+  },
+  {
+    "number": "2793",
+    "name": "Freezing stock for an audit",
+    "file": "2793-audit-freeze.apl",
+    "summary": "مثال 2793 — تجميد الجرد"
+  },
+  {
+    "number": "2794",
+    "name": "Speeding events per 100 km",
+    "file": "2794-speeding-rate.apl",
+    "summary": "مثال 2794 — معدل تجاوز السرعة"
+  },
+  {
+    "number": "2795",
+    "name": "Escalating a complaint",
+    "file": "2795-complaint-escalation.apl",
+    "summary": "مثال 2795 — تصعيد الشكوى"
+  },
+  {
+    "number": "2796",
+    "name": "Lending an exhibit",
+    "file": "2796-loan-checklist.apl",
+    "summary": "مثال 2796 — إعارة معروض"
+  },
+  {
+    "number": "2797",
+    "name": "Archive boxes",
+    "file": "2797-archive-boxes.apl",
+    "summary": "مثال 2797 — صناديق الأرشيف"
+  },
+  {
+    "number": "2798",
+    "name": "Numbers must match the source",
+    "file": "2798-number-mismatch.apl",
+    "summary": "مثال 2798 — مطابقة الأرقام في الترجمة"
+  },
+  {
+    "number": "2799",
+    "name": "Localised string length",
+    "file": "2799-string-length.apl",
+    "summary": "مثال 2799 — طول النص المترجم"
+  },
+  {
+    "number": "2800",
+    "name": "Bleed and trim",
+    "file": "2800-print-trim.apl",
+    "summary": "مثال 2800 — مقاسات القص"
+  },
+  {
+    "number": "2801",
+    "name": "Book printing cost",
+    "file": "2801-print-cost.apl",
+    "summary": "مثال 2801 — تكلفة طباعة كتاب"
+  },
+  {
+    "number": "2802",
+    "name": "Job advert expiry",
+    "file": "2802-job-ad-expiry.apl",
+    "summary": "مثال 2802 — صلاحية إعلان الوظيفة"
+  },
+  {
+    "number": "2803",
+    "name": "The overtime cap",
+    "file": "2803-overtime-cap.apl",
+    "summary": "مثال 2803 — سقف الساعات الإضافية"
+  },
+  {
+    "number": "2804",
+    "name": "Input tax credit",
+    "file": "2804-input-tax.apl",
+    "summary": "مثال 2804 — ضريبة المدخلات"
+  },
+  {
+    "number": "2805",
+    "name": "Consignment settlement",
+    "file": "2805-consignment.apl",
+    "summary": "مثال 2805 — تسوية الأمانة"
+  },
+  {
+    "number": "2806",
+    "name": "Tyre tread depth",
+    "file": "2806-tyre-tread.apl",
+    "summary": "مثال 2806 — عمق الكاوتش"
+  },
+  {
+    "number": "2807",
+    "name": "Calling the customer back",
+    "file": "2807-callback-sla.apl",
+    "summary": "مثال 2807 — معاودة الاتصال"
+  },
+  {
+    "number": "2808",
+    "name": "Van stock minimums",
+    "file": "2808-van-stock.apl",
+    "summary": "مثال 2808 — مخزون عربية الصيانة"
+  },
+  {
+    "number": "2809",
+    "name": "An instalment agreement",
+    "file": "2809-installment-agreement.apl",
+    "summary": "مثال 2809 — اتفاقية تقسيط"
+  },
+  {
+    "number": "2810",
+    "name": "Power of attorney validity",
+    "file": "2810-poa-validity.apl",
+    "summary": "مثال 2810 — صلاحية التوكيل"
+  },
+  {
+    "number": "2811",
+    "name": "The appeal window",
+    "file": "2811-appeal-window.apl",
+    "summary": "مثال 2811 — مدة الاستئناف"
+  },
+  {
+    "number": "2812",
+    "name": "Retention periods",
+    "file": "2812-retention-period.apl",
+    "summary": "مثال 2812 — مدة الحفظ"
+  },
+  {
+    "number": "2813",
+    "name": "Consent expiry",
+    "file": "2813-consent-expiry.apl",
+    "summary": "مثال 2813 — صلاحية الموافقة"
+  },
+  {
+    "number": "2814",
+    "name": "Visitor capacity",
+    "file": "2814-visitor-capacity.apl",
+    "summary": "مثال 2814 — سعة الزوار"
+  },
+  {
+    "number": "2815",
+    "name": "Interlibrary loan fee",
+    "file": "2815-ill-fee.apl",
+    "summary": "مثال 2815 — رسوم الإعارة بين المكتبات"
   }
 ]
