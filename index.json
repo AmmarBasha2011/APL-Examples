@@ -16168,5 +16168,245 @@
     "name": "Parking fee",
     "file": "2695-parking-fee.apl",
     "summary": "مثال 2695 — سعر الانتظار"
+  },
+  {
+    "number": "2696",
+    "name": "Renewal reminder",
+    "file": "2696-subscription-renewal.apl",
+    "summary": "مثال 2696 — تجديد الاشتراك"
+  },
+  {
+    "number": "2697",
+    "name": "Loyalty points",
+    "file": "2697-loyalty-points.apl",
+    "summary": "مثال 2697 — نقاط الولاء"
+  },
+  {
+    "number": "2698",
+    "name": "A gift card balance",
+    "file": "2698-gift-card-balance.apl",
+    "summary": "مثال 2698 — رصيد كارت الهدية"
+  },
+  {
+    "number": "2699",
+    "name": "Approving a refund",
+    "file": "2699-refund-approval.apl",
+    "summary": "مثال 2699 — اعتماد الاسترجاع"
+  },
+  {
+    "number": "2700",
+    "name": "Flagging a suspicious order",
+    "file": "2700-fraud-flag.apl",
+    "summary": "مثال 2700 — علامة اشتباه"
+  },
+  {
+    "number": "2701",
+    "name": "Valuing stock",
+    "file": "2701-inventory-valuation.apl",
+    "summary": "مثال 2701 — تقييم المخزون"
+  },
+  {
+    "number": "2702",
+    "name": "Moving stock between branches",
+    "file": "2702-stock-transfer-approval.apl",
+    "summary": "مثال 2702 — تحويل بين الفروع"
+  },
+  {
+    "number": "2703",
+    "name": "An outdated price list",
+    "file": "2703-price-list-age.apl",
+    "summary": "مثال 2703 — قايمة أسعار قديمة"
+  },
+  {
+    "number": "2704",
+    "name": "Quotation validity",
+    "file": "2704-quotation-validity.apl",
+    "summary": "مثال 2704 — صلاحية عرض السعر"
+  },
+  {
+    "number": "2705",
+    "name": "Invoice numbering",
+    "file": "2705-invoice-sequence.apl",
+    "summary": "مثال 2705 — تسلسل الفواتير"
+  },
+  {
+    "number": "2706",
+    "name": "Payment terms",
+    "file": "2706-payment-terms.apl",
+    "summary": "مثال 2706 — مدة السداد"
+  },
+  {
+    "number": "2707",
+    "name": "Bank reconciliation",
+    "file": "2707-bank-reconciliation.apl",
+    "summary": "مثال 2707 — مطابقة كشف البنك"
+  },
+  {
+    "number": "2708",
+    "name": "A loan repayment schedule",
+    "file": "2708-loan-schedule.apl",
+    "summary": "مثال 2708 — جدول سداد قرض"
+  },
+  {
+    "number": "2709",
+    "name": "Interest on a deposit",
+    "file": "2709-deposit-interest.apl",
+    "summary": "مثال 2709 — فايدة الوديعة"
+  },
+  {
+    "number": "2710",
+    "name": "Comparing savings options",
+    "file": "2710-savings-compare.apl",
+    "summary": "مثال 2710 — مقارنة أوعية الادخار"
+  },
+  {
+    "number": "2711",
+    "name": "Checking a tax return",
+    "file": "2711-tax-return-check.apl",
+    "summary": "مثال 2711 — فحص الإقرار الضريبي"
+  },
+  {
+    "number": "2712",
+    "name": "Audit sampling",
+    "file": "2712-audit-sample.apl",
+    "summary": "مثال 2712 — عينة المراجعة"
+  },
+  {
+    "number": "2713",
+    "name": "Contract value",
+    "file": "2713-contract-value.apl",
+    "summary": "مثال 2713 — قيمة العقد"
+  },
+  {
+    "number": "2714",
+    "name": "Milestone payments",
+    "file": "2714-milestone-payment.apl",
+    "summary": "مثال 2714 — دفع المراحل"
+  },
+  {
+    "number": "2715",
+    "name": "Retention on a payment certificate",
+    "file": "2715-retention.apl",
+    "summary": "مثال 2715 — المحتجز من المستخلص"
+  },
+  {
+    "number": "2716",
+    "name": "Paper waste on a print run",
+    "file": "2716-print-waste.apl",
+    "summary": "مثال 2716 — هالك الطباعة"
+  },
+  {
+    "number": "2717",
+    "name": "A photography package",
+    "file": "2717-photo-package.apl",
+    "summary": "مثال 2717 — باكدج التصوير"
+  },
+  {
+    "number": "2718",
+    "name": "Translation pricing",
+    "file": "2718-translation-rate.apl",
+    "summary": "مثال 2718 — تسعير الترجمة"
+  },
+  {
+    "number": "2719",
+    "name": "A month of tutoring",
+    "file": "2719-tutoring-month.apl",
+    "summary": "مثال 2719 — فاتورة الدروس"
+  },
+  {
+    "number": "2720",
+    "name": "A cleaning quote",
+    "file": "2720-cleaning-quote.apl",
+    "summary": "مثال 2720 — عرض تنظيف"
+  },
+  {
+    "number": "2721",
+    "name": "A pest control contract",
+    "file": "2721-pest-contract.apl",
+    "summary": "مثال 2721 — عقد مكافحة الحشرات"
+  },
+  {
+    "number": "2722",
+    "name": "Solar panel output",
+    "file": "2722-solar-output.apl",
+    "summary": "مثال 2722 — إنتاج الألواح الشمسية"
+  },
+  {
+    "number": "2723",
+    "name": "Generator fuel",
+    "file": "2723-generator-fuel.apl",
+    "summary": "مثال 2723 — وقود المولد"
+  },
+  {
+    "number": "2724",
+    "name": "AC servicing before summer",
+    "file": "2724-ac-maintenance.apl",
+    "summary": "مثال 2724 — صيانة التكييف"
+  },
+  {
+    "number": "2725",
+    "name": "Cleaning the water tank",
+    "file": "2725-tank-cleaning.apl",
+    "summary": "مثال 2725 — تنظيف الخزان"
+  },
+  {
+    "number": "2726",
+    "name": "Elevator inspection",
+    "file": "2726-elevator-inspection.apl",
+    "summary": "مثال 2726 — فحص المصعد"
+  },
+  {
+    "number": "2727",
+    "name": "Fire extinguisher expiry",
+    "file": "2727-extinguisher-expiry.apl",
+    "summary": "مثال 2727 — صلاحية طفاية الحريق"
+  },
+  {
+    "number": "2728",
+    "name": "Restocking a first aid kit",
+    "file": "2728-first-aid-restock.apl",
+    "summary": "مثال 2728 — تعبئة شنطة الإسعافات"
+  },
+  {
+    "number": "2729",
+    "name": "Safety training expiry",
+    "file": "2729-safety-training.apl",
+    "summary": "مثال 2729 — صلاحية تدريب السلامة"
+  },
+  {
+    "number": "2730",
+    "name": "Temperature log check",
+    "file": "2730-temperature-log.apl",
+    "summary": "مثال 2730 — سجل الحرارة"
+  },
+  {
+    "number": "2731",
+    "name": "A cold chain excursion",
+    "file": "2731-cold-chain.apl",
+    "summary": "مثال 2731 — تقرير سلسلة التبريد"
+  },
+  {
+    "number": "2732",
+    "name": "A pharmacy fridge alert",
+    "file": "2732-fridge-alert.apl",
+    "summary": "مثال 2732 — إنذار ثلاجة الأدوية"
+  },
+  {
+    "number": "2733",
+    "name": "Bakery production plan",
+    "file": "2733-bakery-plan.apl",
+    "summary": "مثال 2733 — خطة المخبز"
+  },
+  {
+    "number": "2734",
+    "name": "Butcher's yield",
+    "file": "2734-butcher-yield.apl",
+    "summary": "مثال 2734 — نسبة التصافي"
+  },
+  {
+    "number": "2735",
+    "name": "Fish freshness",
+    "file": "2735-fish-freshness.apl",
+    "summary": "مثال 2735 — طزاجة السمك"
   }
 ]
