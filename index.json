@@ -13213,98 +13213,92 @@
   },
   {
     "number": "2203",
-    "name": "Classifying characters in text",
-    "file": "2203-char-classes.apl",
-    "summary": "مثال 2203 — تصنيف حروف النص"
+    "name": "Is the word an isogram?",
+    "file": "2203-isogram.apl",
+    "summary": "مثال 2203 — هل الكلمة بلا حرف مكرر؟"
   },
   {
     "number": "2204",
-    "name": "Is the word an isogram?",
-    "file": "2204-isogram.apl",
-    "summary": "مثال 2204 — هل الكلمة بلا حرف مكرر؟"
+    "name": "The most common letter",
+    "file": "2204-common-letter.apl",
+    "summary": "مثال 2204 — الحرف الأكثر تكرارا"
   },
   {
     "number": "2205",
-    "name": "The most common letter",
-    "file": "2205-common-letter.apl",
-    "summary": "مثال 2205 — الحرف الأكثر تكرارا"
+    "name": "Safe division",
+    "file": "2205-safe-divide.apl",
+    "summary": "مثال 2205 — قسمة آمنة"
   },
   {
     "number": "2206",
-    "name": "Safe division",
-    "file": "2206-safe-divide.apl",
-    "summary": "مثال 2206 — قسمة آمنة"
+    "name": "Comparing decimal numbers",
+    "file": "2206-float-epsilon.apl",
+    "summary": "مثال 2206 — مقارنة الأعداد العشرية"
   },
   {
     "number": "2207",
-    "name": "Comparing decimal numbers",
-    "file": "2207-float-epsilon.apl",
-    "summary": "مثال 2207 — مقارنة الأعداد العشرية"
+    "name": "The next given weekday",
+    "file": "2207-next-weekday.apl",
+    "summary": "مثال 2207 — التاريخ الجاي ليوم معين"
   },
   {
     "number": "2208",
-    "name": "The next given weekday",
-    "file": "2208-next-weekday.apl",
-    "summary": "مثال 2208 — التاريخ الجاي ليوم معين"
+    "name": "Days left in the year",
+    "file": "2208-days-to-year-end.apl",
+    "summary": "مثال 2208 — الأيام الباقية في السنة"
   },
   {
     "number": "2209",
-    "name": "Days left in the year",
-    "file": "2209-days-to-year-end.apl",
-    "summary": "مثال 2209 — الأيام الباقية في السنة"
+    "name": "Week number of the year",
+    "file": "2209-week-number.apl",
+    "summary": "مثال 2209 — رقم الأسبوع في السنة"
   },
   {
     "number": "2210",
-    "name": "Week number of the year",
-    "file": "2210-week-number.apl",
-    "summary": "مثال 2210 — رقم الأسبوع في السنة"
+    "name": "Is the date a weekend?",
+    "file": "2210-is-weekend.apl",
+    "summary": "مثال 2210 — هل اليوم في الأجازة؟"
   },
   {
     "number": "2211",
-    "name": "Is the date a weekend?",
-    "file": "2211-is-weekend.apl",
-    "summary": "مثال 2211 — هل اليوم في الأجازة؟"
+    "name": "Generating a range of dates",
+    "file": "2211-date-range.apl",
+    "summary": "مثال 2211 — توليد نطاق تواريخ"
   },
   {
     "number": "2212",
-    "name": "Generating a range of dates",
-    "file": "2212-date-range.apl",
-    "summary": "مثال 2212 — توليد نطاق تواريخ"
+    "name": "Sorting a dictionary by its values",
+    "file": "2212-sort-dict-value.apl",
+    "summary": "مثال 2212 — ترتيب قاموس بقيمه"
   },
   {
     "number": "2213",
-    "name": "Sorting a dictionary by its values",
-    "file": "2213-sort-dict-value.apl",
-    "summary": "مثال 2213 — ترتيب قاموس بقيمه"
+    "name": "Flattening a nested list",
+    "file": "2213-deep-flatten.apl",
+    "summary": "مثال 2213 — تسطيح قائمة متداخلة"
   },
   {
     "number": "2214",
-    "name": "Flattening a nested list",
-    "file": "2214-deep-flatten.apl",
-    "summary": "مثال 2214 — تسطيح قائمة متداخلة"
+    "name": "A dictionary from two lists",
+    "file": "2214-zip-dict.apl",
+    "summary": "مثال 2214 — قاموس من قائمتين"
   },
   {
     "number": "2215",
-    "name": "A dictionary from two lists",
-    "file": "2215-zip-dict.apl",
-    "summary": "مثال 2215 — قاموس من قائمتين"
+    "name": "Removing empty values",
+    "file": "2215-remove-none.apl",
+    "summary": "مثال 2215 — شيل القيم الفاضية"
   },
   {
     "number": "2216",
-    "name": "Removing empty values",
-    "file": "2216-remove-none.apl",
-    "summary": "مثال 2216 — شيل القيم الفاضية"
+    "name": "Reading time of a text",
+    "file": "2216-reading-time.apl",
+    "summary": "مثال 2216 — زمن قراءة النص"
   },
   {
     "number": "2217",
-    "name": "Reading time of a text",
-    "file": "2217-reading-time.apl",
-    "summary": "مثال 2217 — زمن قراءة النص"
-  },
-  {
-    "number": "2218",
     "name": "Checking an email's shape",
-    "file": "2218-validate-email.apl",
-    "summary": "مثال 2218 — فحص شكل الإيميل"
+    "file": "2217-validate-email.apl",
+    "summary": "مثال 2217 — فحص شكل الإيميل"
   }
 ]
