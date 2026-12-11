@@ -58,3 +58,36 @@
 | فحص الإيميل بالإرسال | 2218 (فحص شكلي بس) |
 | المنخل الأولي | 1338، 1083، 1084 |
 | الفرز السريع | 12، 1302 (بحث ثنائي)، فرز موجود في 490 |
+
+## دفعة 2218-2257
+
+| الفكرة المرفوضة | المثال الموجود |
+| --- | --- |
+| الأعداد الترتيبية للمؤنث | 2143 (الترتيبي)، 1144 |
+| موضع الهمزة وسط الكلمة | 2161، 2033 |
+| جدول المفرد/المثنى/الجمع | 2010، 2160، 2169 |
+| لقب بحسب الجنس | 2157 |
+| شبكة تقويم شهر | 351، 274، coptic calendar |
+| مسافة هامنغ | hamming distance، hamming weight |
+| عدد الانقلابات | count inversions |
+| Union-Find | union find |
+| Trie | trie، trie autocomplete |
+| الترتيب الطوبولوجي | topological order kahn |
+| الكومة وأعلى ك | heap sort، priority queue |
+| تجميع المتتالي | dedupe consecutive، longest consecutive |
+| تدوير نص | rotate string |
+| شفرة جراي | gray code |
+| فحص سودوكو | valid sudoku board |
+| جمع الأعداد الكبيرة | bigint multiply |
+| عكس القاموس | invert dictionary |
+| دمج الفترات | merge intervals |
+| المسافة بين نقطتين | distance between two points |
+| الوسيط المتحرك | median stream |
+| مجموع النطاق | prefix sums، running total |
+| نسبة الحروف المتحركة | reverse vowels، count sorted vowels |
+| كشف لغة الكيبورد | keyboard row words، Arabic keyboard mapping |
+| المتوسط الموزون | weighted average |
+| معاني حروف الجر | 2172 |
+| أطول تكرار | longest run of same character |
+| مجموع الأرقام | digit sum repeat، factorial digit sum |
+| تصنيف الحروف (كان مثال ميزة) | اتشال من دفعة 2169-2218 |

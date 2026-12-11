@@ -13300,5 +13300,245 @@
     "name": "Checking an email's shape",
     "file": "2217-validate-email.apl",
     "summary": "مثال 2217 — فحص شكل الإيميل"
+  },
+  {
+    "number": "2218",
+    "name": "Arabic has no letter case",
+    "file": "2218-arabic-no-case.apl",
+    "summary": "مثال 2218 — العربي مالهوش حالة حروف"
+  },
+  {
+    "number": "2219",
+    "name": "The question tag",
+    "file": "2219-question-tag.apl",
+    "summary": "مثال 2219 — ذيل السؤال"
+  },
+  {
+    "number": "2220",
+    "name": "Emphasis with inna",
+    "file": "2220-emphasis.apl",
+    "summary": "مثال 2220 — التوكيد بإنّ"
+  },
+  {
+    "number": "2221",
+    "name": "Sorting by last name",
+    "file": "2221-last-name-sort.apl",
+    "summary": "مثال 2221 — ترتيب بالأسماء الأخيرة"
+  },
+  {
+    "number": "2222",
+    "name": "A word's shape from its sorted letters",
+    "file": "2222-word-shape.apl",
+    "summary": "مثال 2222 — شكل الكلمة بترتيب حروفها"
+  },
+  {
+    "number": "2223",
+    "name": "Season from the month",
+    "file": "2223-season.apl",
+    "summary": "مثال 2223 — الفصل من الشهر"
+  },
+  {
+    "number": "2224",
+    "name": "Page number out of a total",
+    "file": "2224-page-of.apl",
+    "summary": "مثال 2224 — رقم الصفحة من الإجمالي"
+  },
+  {
+    "number": "2225",
+    "name": "The non-breaking space",
+    "file": "2225-nbsp.apl",
+    "summary": "مثال 2225 — المسافة اللي مش بتتكسر"
+  },
+  {
+    "number": "2226",
+    "name": "Counting diacritics per word",
+    "file": "2226-tashkeel-count.apl",
+    "summary": "مثال 2226 — عدد الحركات في الكلمة"
+  },
+  {
+    "number": "2227",
+    "name": "Sentences that start with a conjunction",
+    "file": "2227-sentence-conjunction.apl",
+    "summary": "مثال 2227 — الجملة بتبدأ بحرف عطف؟"
+  },
+  {
+    "number": "2228",
+    "name": "Counting hamzas by shape",
+    "file": "2228-hamza-count.apl",
+    "summary": "مثال 2228 — عد الهمزات بأشكالها"
+  },
+  {
+    "number": "2229",
+    "name": "Currency symbols in text",
+    "file": "2229-currency-symbols.apl",
+    "summary": "مثال 2229 — رموز العملات"
+  },
+  {
+    "number": "2230",
+    "name": "Grouping words by their first letter",
+    "file": "2230-initial-group.apl",
+    "summary": "مثال 2230 — تجميع الكلمات بالحرف الأول"
+  },
+  {
+    "number": "2231",
+    "name": "A word repeated twice in a row",
+    "file": "2231-doubled-word.apl",
+    "summary": "مثال 2231 — كلمة مكررة مرتين"
+  },
+  {
+    "number": "2232",
+    "name": "The longest word in a text",
+    "file": "2232-longest-word.apl",
+    "summary": "مثال 2232 — أطول كلمة في النص"
+  },
+  {
+    "number": "2233",
+    "name": "Splitting text at numbers",
+    "file": "2233-split-on-numbers.apl",
+    "summary": "مثال 2233 — تقسيم النص على الأرقام"
+  },
+  {
+    "number": "2234",
+    "name": "Negation by prefix",
+    "file": "2234-negation-prefix.apl",
+    "summary": "مثال 2234 — النفي بالبادئة"
+  },
+  {
+    "number": "2235",
+    "name": "Relative day names",
+    "file": "2235-relative-days.apl",
+    "summary": "مثال 2235 — أسماء الأيام النسبية"
+  },
+  {
+    "number": "2236",
+    "name": "Fixing common Arabic typos",
+    "file": "2236-typos-map.apl",
+    "summary": "مثال 2236 — تصحيح أخطاء شائعة"
+  },
+  {
+    "number": "2237",
+    "name": "Kashida for even line length",
+    "file": "2237-kashida.apl",
+    "summary": "مثال 2237 — التطويل لتساوي الأسطر"
+  },
+  {
+    "number": "2238",
+    "name": "Gulf versus Egyptian words",
+    "file": "2238-gulf-words.apl",
+    "summary": "مثال 2238 — كلمات خليجية مقابل مصرية"
+  },
+  {
+    "number": "2239",
+    "name": "Future with the sa- prefix",
+    "file": "2239-future-prefix.apl",
+    "summary": "مثال 2239 — المستقبل بالسين"
+  },
+  {
+    "number": "2240",
+    "name": "Short weekday names",
+    "file": "2240-weekday-short.apl",
+    "summary": "مثال 2240 — اختصارات أيام الأسبوع"
+  },
+  {
+    "number": "2241",
+    "name": "Ordering with adverbial ordinals",
+    "file": "2241-adverb-ordinal.apl",
+    "summary": "مثال 2241 — الترتيب بأولاً وثانياً"
+  },
+  {
+    "number": "2242",
+    "name": "Quick stats about a text",
+    "file": "2242-text-stats.apl",
+    "summary": "مثال 2242 — إحصاء سريع لنص"
+  },
+  {
+    "number": "2243",
+    "name": "Tatweel does not count as width",
+    "file": "2243-tatweel-width.apl",
+    "summary": "مثال 2243 — التطويل مش بياخد مساحة"
+  },
+  {
+    "number": "2244",
+    "name": "Sentences per paragraph",
+    "file": "2244-sentence-per-paragraph.apl",
+    "summary": "مثال 2244 — عدد الجمل في كل فقرة"
+  },
+  {
+    "number": "2245",
+    "name": "Text entropy",
+    "file": "2245-entropy.apl",
+    "summary": "مثال 2245 — إنتروبيا نص"
+  },
+  {
+    "number": "2246",
+    "name": "Interval overlap",
+    "file": "2246-interval-overlap.apl",
+    "summary": "مثال 2246 — تقاطع الفترات"
+  },
+  {
+    "number": "2247",
+    "name": "Deduplicating records by a key",
+    "file": "2247-dedupe-by-key.apl",
+    "summary": "مثال 2247 — إزالة التكرار بمفتاح"
+  },
+  {
+    "number": "2248",
+    "name": "Counting set bits",
+    "file": "2248-popcount.apl",
+    "summary": "مثال 2248 — عد البتات المضبوطة"
+  },
+  {
+    "number": "2249",
+    "name": "Merging nested configuration",
+    "file": "2249-config-merge.apl",
+    "summary": "مثال 2249 — دمج إعدادات متداخلة"
+  },
+  {
+    "number": "2250",
+    "name": "Retrying an operation",
+    "file": "2250-retry-loop.apl",
+    "summary": "مثال 2250 — إعادة المحاولة"
+  },
+  {
+    "number": "2251",
+    "name": "Top n scores",
+    "file": "2251-top-n-score.apl",
+    "summary": "مثال 2251 — أعلى ن نتائج"
+  },
+  {
+    "number": "2252",
+    "name": "Breaking ties",
+    "file": "2252-tie-break.apl",
+    "summary": "مثال 2252 — كسر التعادل"
+  },
+  {
+    "number": "2253",
+    "name": "Maximum of each row",
+    "file": "2253-row-max.apl",
+    "summary": "مثال 2253 — أكبر قيمة في كل صف"
+  },
+  {
+    "number": "2254",
+    "name": "CSV rows to dictionaries",
+    "file": "2254-csv-to-dict.apl",
+    "summary": "مثال 2254 — من CSV لقوايم سجلات"
+  },
+  {
+    "number": "2255",
+    "name": "Bearing between two points",
+    "file": "2255-bearing.apl",
+    "summary": "مثال 2255 — الاتجاه بين نقطتين"
+  },
+  {
+    "number": "2256",
+    "name": "Neighbors of a cell in a grid",
+    "file": "2256-grid-neighbors.apl",
+    "summary": "مثال 2256 — جيران الخلية في شبكة"
+  },
+  {
+    "number": "2257",
+    "name": "Normalizing an angle",
+    "file": "2257-angle-normalize.apl",
+    "summary": "مثال 2257 — تطبيع الزاوية"
   }
 ]
