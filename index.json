@@ -13540,5 +13540,245 @@
     "name": "Normalizing an angle",
     "file": "2257-angle-normalize.apl",
     "summary": "مثال 2257 — تطبيع الزاوية"
+  },
+  {
+    "number": "2258",
+    "name": "Verb, subject, object order",
+    "file": "2258-verb-object-order.apl",
+    "summary": "مثال 2258 — ترتيب الفعل والفاعل والمفعول"
+  },
+  {
+    "number": "2259",
+    "name": "The dual pronoun",
+    "file": "2259-dual-pronoun.apl",
+    "summary": "مثال 2259 — ضمير المثنى"
+  },
+  {
+    "number": "2260",
+    "name": "Relative pronouns",
+    "file": "2260-relative-pronoun.apl",
+    "summary": "مثال 2260 — الأسماء الموصولة"
+  },
+  {
+    "number": "2261",
+    "name": "Prepositional phrases",
+    "file": "2261-prepositional-phrase.apl",
+    "summary": "مثال 2261 — الجار والمجرور"
+  },
+  {
+    "number": "2262",
+    "name": "Number gender agreement",
+    "file": "2262-numbers-feminine.apl",
+    "summary": "مثال 2262 — تذكير العدد وتأنيثه"
+  },
+  {
+    "number": "2263",
+    "name": "Ordering date parts",
+    "file": "2263-date-ordering.apl",
+    "summary": "مثال 2263 — ترتيب أجزاء التاريخ"
+  },
+  {
+    "number": "2264",
+    "name": "Month names after numbers",
+    "file": "2264-month-plural.apl",
+    "summary": "مثال 2264 — الشهور بعد أعداد"
+  },
+  {
+    "number": "2265",
+    "name": "Most frequent Arabic letters",
+    "file": "2265-letter-frequency-top.apl",
+    "summary": "مثال 2265 — أكثر الحروف في نص عربي"
+  },
+  {
+    "number": "2266",
+    "name": "Punctuation marks in text",
+    "file": "2266-punctuation-count.apl",
+    "summary": "مثال 2266 — علامات الترقيم في النص"
+  },
+  {
+    "number": "2267",
+    "name": "Question or exclamation",
+    "file": "2267-question-exclamation.apl",
+    "summary": "مثال 2267 — سؤال ولا تعجب؟"
+  },
+  {
+    "number": "2268",
+    "name": "Short sentences",
+    "file": "2268-short-sentence.apl",
+    "summary": "مثال 2268 — الجمل القصيرة"
+  },
+  {
+    "number": "2269",
+    "name": "Formal greetings",
+    "file": "2269-greeting-formal.apl",
+    "summary": "مثال 2269 — التحية الرسمية"
+  },
+  {
+    "number": "2270",
+    "name": "The family name",
+    "file": "2270-family-name.apl",
+    "summary": "مثال 2270 — اسم العائلة"
+  },
+  {
+    "number": "2271",
+    "name": "Yes/no questions",
+    "file": "2271-yes-no-question.apl",
+    "summary": "مثال 2271 — السؤال اللي بيتجاوب بنعم أو لا"
+  },
+  {
+    "number": "2272",
+    "name": "Turning a statement into a negation",
+    "file": "2272-negation-transform.apl",
+    "summary": "مثال 2272 — تحويل الخبر لنفي"
+  },
+  {
+    "number": "2273",
+    "name": "The imperative form",
+    "file": "2273-imperative-form.apl",
+    "summary": "مثال 2273 — صيغة الأمر"
+  },
+  {
+    "number": "2274",
+    "name": "Deductions from a salary",
+    "file": "2274-salary-deduction.apl",
+    "summary": "مثال 2274 — خصم من الراتب"
+  },
+  {
+    "number": "2275",
+    "name": "Grade letters",
+    "file": "2275-grade-letter.apl",
+    "summary": "مثال 2275 — تقدير الدرجة"
+  },
+  {
+    "number": "2276",
+    "name": "Two discounts in sequence",
+    "file": "2276-two-discounts.apl",
+    "summary": "مثال 2276 — خصمين ورا بعض"
+  },
+  {
+    "number": "2277",
+    "name": "An installment plan",
+    "file": "2277-installment-plan.apl",
+    "summary": "مثال 2277 — جدول أقساط"
+  },
+  {
+    "number": "2278",
+    "name": "Splitting a bill",
+    "file": "2278-receipt-split.apl",
+    "summary": "مثال 2278 — تقسيم الفاتورة"
+  },
+  {
+    "number": "2279",
+    "name": "Fuel cost for a trip",
+    "file": "2279-fuel-cost.apl",
+    "summary": "مثال 2279 — تكلفة البنزين لرحلة"
+  },
+  {
+    "number": "2280",
+    "name": "Time from distance and speed",
+    "file": "2280-distance-time.apl",
+    "summary": "مثال 2280 — الوقت من المسافة والسرعة"
+  },
+  {
+    "number": "2281",
+    "name": "Age in months",
+    "file": "2281-age-months.apl",
+    "summary": "مثال 2281 — العمر بالشهور"
+  },
+  {
+    "number": "2282",
+    "name": "Counting working days",
+    "file": "2282-workday-count.apl",
+    "summary": "مثال 2282 — عدد أيام العمل"
+  },
+  {
+    "number": "2283",
+    "name": "Rotating a duty roster",
+    "file": "2283-roster-rotate.apl",
+    "summary": "مثال 2283 — توزيع المناوبات بالتناوب"
+  },
+  {
+    "number": "2284",
+    "name": "Transforming sentence form",
+    "file": "2284-sentence-transform.apl",
+    "summary": "مثال 2284 — تحويل صيغة الجملة"
+  },
+  {
+    "number": "2285",
+    "name": "Redacting sensitive data",
+    "file": "2285-text-redact.apl",
+    "summary": "مثال 2285 — حجب بيانات حساسة"
+  },
+  {
+    "number": "2286",
+    "name": "Formatting numbers with thousands separators",
+    "file": "2286-number-format-arabic.apl",
+    "summary": "مثال 2286 — تنسيق الأرقام بفواصل الآلاف"
+  },
+  {
+    "number": "2287",
+    "name": "Average line length",
+    "file": "2287-average-line-length.apl",
+    "summary": "مثال 2287 — متوسط طول السطر"
+  },
+  {
+    "number": "2288",
+    "name": "Extracting quoted text",
+    "file": "2288-quote-extract.apl",
+    "summary": "مثال 2288 — استخراج الاقتباسات"
+  },
+  {
+    "number": "2289",
+    "name": "Distribution of word lengths",
+    "file": "2289-word-length-histogram.apl",
+    "summary": "مثال 2289 — توزيع أطوال الكلمات"
+  },
+  {
+    "number": "2290",
+    "name": "Time in words",
+    "file": "2290-time-in-words.apl",
+    "summary": "مثال 2290 — الساعة بالكلام"
+  },
+  {
+    "number": "2291",
+    "name": "A bulleted list",
+    "file": "2291-bullet-list.apl",
+    "summary": "مثال 2291 — قايمة نقطية"
+  },
+  {
+    "number": "2292",
+    "name": "Duplicate lines",
+    "file": "2292-duplicate-lines.apl",
+    "summary": "مثال 2292 — السطور المكررة"
+  },
+  {
+    "number": "2293",
+    "name": "Arabic long vowels",
+    "file": "2293-arabic-vowels.apl",
+    "summary": "مثال 2293 — حروف العلة في العربي"
+  },
+  {
+    "number": "2294",
+    "name": "Hamza at the start of a word",
+    "file": "2294-hamza-initial-count.apl",
+    "summary": "مثال 2294 — الهمزة في أول الكلمة"
+  },
+  {
+    "number": "2295",
+    "name": "Splitting numbers into even and odd",
+    "file": "2295-split-even-odd.apl",
+    "summary": "مثال 2295 — قسمة الأرقام زوجي وفردي"
+  },
+  {
+    "number": "2296",
+    "name": "Top keywords after removing stop words",
+    "file": "2296-keyword-top.apl",
+    "summary": "مثال 2296 — أهم الكلمات بعد شيل أدوات الربط"
+  },
+  {
+    "number": "2297",
+    "name": "Column totals in a table",
+    "file": "2297-sum-columns.apl",
+    "summary": "مثال 2297 — مجموع أعمدة جدول"
   }
 ]

@@ -91,3 +91,21 @@
 | أطول تكرار | longest run of same character |
 | مجموع الأرقام | digit sum repeat، factorial digit sum |
 | تصنيف الحروف (كان مثال ميزة) | اتشال من دفعة 2169-2218 |
+
+## دفعة 2258-2297
+
+| الفكرة المرفوضة | المثال الموجود |
+| --- | --- |
+| أحرف أولى من اسم | 2133، acronym from phrase initials |
+| عنوان بحالة أحرف | 73، 232، title case |
+| استخراج الكلمات المفتاحية (بدون توقيف) | 2113، 1396 |
+| هاشتاجات ومنشن | Extract hashtags and mentions |
+| الساعة بعقارب | clock hands angle، vector clock |
+| بادئة أبو/ابن | tabu search (تصادم اسم) |
+| عدد المقاطع | syllable estimate by vowel groups |
+| تقريب العملة | Round money with Decimal |
+| نسبة الحضور | student attendance record |
+| ضريبة القيمة المضافة | vat invoice، invoice total with vat |
+| فحص السنة الكبيسة | leap years، leap years between |
+| توزيع مناوبات باسم shift | xorshift، caesar shift |
+| كشف الإيموجي | emoji grapheme split |
