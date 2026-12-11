@@ -15208,5 +15208,245 @@
     "name": "A price tag",
     "file": "2535-price-tag.apl",
     "summary": "مثال 2535 — بطاقة سعر"
+  },
+  {
+    "number": "2536",
+    "name": "The shorter headline",
+    "file": "2536-shorter-headline.apl",
+    "summary": "مثال 2536 — أقصر عنوان"
+  },
+  {
+    "number": "2537",
+    "name": "Names that take no tanwin",
+    "file": "2537-no-tanwin.apl",
+    "summary": "مثال 2537 — الممنوع من الصرف"
+  },
+  {
+    "number": "2538",
+    "name": "The hollow verb",
+    "file": "2538-hollow-verb.apl",
+    "summary": "مثال 2538 — الفعل الأجوف"
+  },
+  {
+    "number": "2539",
+    "name": "The final-weak verb",
+    "file": "2539-final-weak.apl",
+    "summary": "مثال 2539 — الفعل الناقص"
+  },
+  {
+    "number": "2540",
+    "name": "Reading a comparison out of a review",
+    "file": "2540-preference-phrase.apl",
+    "summary": "مثال 2540 — التفضيل في المراجعات"
+  },
+  {
+    "number": "2541",
+    "name": "Ordering the steps",
+    "file": "2541-conjunction-order.apl",
+    "summary": "مثال 2541 — ترتيب الواو وثم والفاء"
+  },
+  {
+    "number": "2542",
+    "name": "The adjective from a place",
+    "file": "2542-nisba-adjective.apl",
+    "summary": "مثال 2542 — النسبة"
+  },
+  {
+    "number": "2543",
+    "name": "The dose cap",
+    "file": "2543-dose-cap.apl",
+    "summary": "مثال 2543 — سقف الجرعة"
+  },
+  {
+    "number": "2544",
+    "name": "Two appointments in the same slot",
+    "file": "2544-appointment-overlap.apl",
+    "summary": "مثال 2544 — تعارض المواعيد"
+  },
+  {
+    "number": "2545",
+    "name": "Refill eligibility",
+    "file": "2545-refill-rule.apl",
+    "summary": "مثال 2545 — إعادة الصرف"
+  },
+  {
+    "number": "2546",
+    "name": "Passport validity for travel",
+    "file": "2546-passport-validity.apl",
+    "summary": "مثال 2546 — صلاحية الجواز للسفر"
+  },
+  {
+    "number": "2547",
+    "name": "Customs duty tiers",
+    "file": "2547-customs-tiers.apl",
+    "summary": "مثال 2547 — شرائح الجمارك"
+  },
+  {
+    "number": "2548",
+    "name": "Checking a delivery note against an invoice",
+    "file": "2548-delivery-note-check.apl",
+    "summary": "مثال 2548 — مطابقة إذن التسليم بالفاتورة"
+  },
+  {
+    "number": "2549",
+    "name": "Chargeable weight",
+    "file": "2549-volumetric-weight.apl",
+    "summary": "مثال 2549 — الوزن الحجمي"
+  },
+  {
+    "number": "2550",
+    "name": "A tiered electricity bill",
+    "file": "2550-utility-tiers.apl",
+    "summary": "مثال 2550 — فاتورة الكهرباء الشرائحية"
+  },
+  {
+    "number": "2551",
+    "name": "Capping a loan deduction",
+    "file": "2551-loan-deduction-cap.apl",
+    "summary": "مثال 2551 — خصم القرض بسقف"
+  },
+  {
+    "number": "2552",
+    "name": "Overtime multipliers",
+    "file": "2552-overtime-multipliers.apl",
+    "summary": "مثال 2552 — بدل الساعات الإضافية"
+  },
+  {
+    "number": "2553",
+    "name": "A timetable clash",
+    "file": "2553-timetable-clash.apl",
+    "summary": "مثال 2553 — تعارض الجدول"
+  },
+  {
+    "number": "2554",
+    "name": "Seating for an exam",
+    "file": "2554-exam-seating.apl",
+    "summary": "مثال 2554 — توزيع اللجان"
+  },
+  {
+    "number": "2555",
+    "name": "Two discounts on one item",
+    "file": "2555-stacked-discount.apl",
+    "summary": "مثال 2555 — خصمين على نفس المنتج"
+  },
+  {
+    "number": "2556",
+    "name": "The reorder point",
+    "file": "2556-reorder-point.apl",
+    "summary": "مثال 2556 — نقطة إعادة الطلب"
+  },
+  {
+    "number": "2557",
+    "name": "Price per kilo",
+    "file": "2557-unit-price.apl",
+    "summary": "مثال 2557 — سعر الكيلو"
+  },
+  {
+    "number": "2558",
+    "name": "A capped rent increase",
+    "file": "2558-rent-increase.apl",
+    "summary": "مثال 2558 — زيادة الإيجار"
+  },
+  {
+    "number": "2559",
+    "name": "A pro-rata first month",
+    "file": "2559-rent-prorata.apl",
+    "summary": "مثال 2559 — إيجار الشهر الأول بالنسبة"
+  },
+  {
+    "number": "2560",
+    "name": "Splitting a shared bill",
+    "file": "2560-shared-bill.apl",
+    "summary": "مثال 2560 — تقسيم فاتورة مشتركة"
+  },
+  {
+    "number": "2561",
+    "name": "Trimming a headline at a word",
+    "file": "2561-headline-trim.apl",
+    "summary": "مثال 2561 — قص العنوان عند كلمة"
+  },
+  {
+    "number": "2562",
+    "name": "Dates inside Arabic text",
+    "file": "2562-arabic-dates.apl",
+    "summary": "مثال 2562 — تواريخ في نص عربي"
+  },
+  {
+    "number": "2563",
+    "name": "Pulling hashtags out of a post",
+    "file": "2563-hashtags.apl",
+    "summary": "مثال 2563 — استخراج الهاشتاجات"
+  },
+  {
+    "number": "2564",
+    "name": "Months to a savings goal",
+    "file": "2564-savings-goal.apl",
+    "summary": "مثال 2564 — خطة ادخار"
+  },
+  {
+    "number": "2565",
+    "name": "An irrigation schedule",
+    "file": "2565-irrigation-schedule.apl",
+    "summary": "مثال 2565 — جدول الري"
+  },
+  {
+    "number": "2566",
+    "name": "Counting notice days",
+    "file": "2566-notice-days.apl",
+    "summary": "مثال 2566 — حساب مدة الإخطار"
+  },
+  {
+    "number": "2567",
+    "name": "The VAT rounding difference",
+    "file": "2567-vat-rounding.apl",
+    "summary": "مثال 2567 — فرق تقريب الضريبة"
+  },
+  {
+    "number": "2568",
+    "name": "Is the form complete",
+    "file": "2568-form-completeness.apl",
+    "summary": "مثال 2568 — اكتمال النموذج"
+  },
+  {
+    "number": "2569",
+    "name": "Numbering the clauses",
+    "file": "2569-clause-numbering.apl",
+    "summary": "مثال 2569 — ترقيم بنود العقد"
+  },
+  {
+    "number": "2570",
+    "name": "A crop rotation",
+    "file": "2570-crop-rotation.apl",
+    "summary": "مثال 2570 — دورة المحاصيل"
+  },
+  {
+    "number": "2571",
+    "name": "The shipping zone",
+    "file": "2571-shipping-zone.apl",
+    "summary": "مثال 2571 — منطقة الشحن"
+  },
+  {
+    "number": "2572",
+    "name": "How long the queue is running",
+    "file": "2572-clinic-wait.apl",
+    "summary": "مثال 2572 — وقت الانتظار في العيادة"
+  },
+  {
+    "number": "2573",
+    "name": "School fees in instalments",
+    "file": "2573-fees-installments.apl",
+    "summary": "مثال 2573 — تقسيط المصاريف الدراسية"
+  },
+  {
+    "number": "2574",
+    "name": "Margin is not markup",
+    "file": "2574-margin-markup.apl",
+    "summary": "مثال 2574 — الفرق بين الهامش والمكسب"
+  },
+  {
+    "number": "2575",
+    "name": "Checking a legal notice",
+    "file": "2575-notice-letter-check.apl",
+    "summary": "مثال 2575 — فحص إخطار قانوني"
   }
 ]
