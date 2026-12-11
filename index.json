@@ -17128,5 +17128,245 @@
     "name": "Purging old data",
     "file": "2855-retention-purge.apl",
     "summary": "مثال 2855 — حذف البيانات القديمة"
+  },
+  {
+    "number": "2856",
+    "name": "An extra rental day",
+    "file": "2856-rental-extra-day.apl",
+    "summary": "مثال 2856 — يوم زيادة في الإيجار"
+  },
+  {
+    "number": "2857",
+    "name": "The fuel policy",
+    "file": "2857-fuel-policy.apl",
+    "summary": "مثال 2857 — سياسة الوقود"
+  },
+  {
+    "number": "2858",
+    "name": "Estimating a move",
+    "file": "2858-moving-volume.apl",
+    "summary": "مثال 2858 — تقدير حجم النقل"
+  },
+  {
+    "number": "2859",
+    "name": "Picking a storage unit",
+    "file": "2859-storage-size.apl",
+    "summary": "مثال 2859 — مقاس المخزن"
+  },
+  {
+    "number": "2860",
+    "name": "Laundry pricing by weight",
+    "file": "2860-laundry-price.apl",
+    "summary": "مثال 2860 — سعر المغسلة"
+  },
+  {
+    "number": "2861",
+    "name": "Upgrading a car wash",
+    "file": "2861-carwash-upgrade.apl",
+    "summary": "مثال 2861 — ترقية الغسيل"
+  },
+  {
+    "number": "2862",
+    "name": "A no-show fee at a salon",
+    "file": "2862-noshow-fee.apl",
+    "summary": "مثال 2862 — رسوم عدم الحضور"
+  },
+  {
+    "number": "2863",
+    "name": "Grooming duration by size",
+    "file": "2863-grooming-duration.apl",
+    "summary": "مثال 2863 — مدة الحلاقة"
+  },
+  {
+    "number": "2864",
+    "name": "A wedding budget split",
+    "file": "2864-wedding-budget.apl",
+    "summary": "مثال 2864 — توزيع ميزانية الفرح"
+  },
+  {
+    "number": "2865",
+    "name": "AV equipment checklist",
+    "file": "2865-av-checklist.apl",
+    "summary": "مثال 2865 — تجهيزات الصوت"
+  },
+  {
+    "number": "2866",
+    "name": "Business card sheets",
+    "file": "2866-card-sheets.apl",
+    "summary": "مثال 2866 — كروت شخصية"
+  },
+  {
+    "number": "2867",
+    "name": "Milk per drink",
+    "file": "2867-milk-usage.apl",
+    "summary": "مثال 2867 — استهلاك اللبن"
+  },
+  {
+    "number": "2868",
+    "name": "Par levels",
+    "file": "2868-par-level.apl",
+    "summary": "مثال 2868 — مستوى التجهيز"
+  },
+  {
+    "number": "2869",
+    "name": "Pool chemicals",
+    "file": "2869-pool-chemicals.apl",
+    "summary": "مثال 2869 — كيماويات المسجد"
+  },
+  {
+    "number": "2870",
+    "name": "Plants per area",
+    "file": "2870-plant-count.apl",
+    "summary": "مثال 2870 — عدد النباتات"
+  },
+  {
+    "number": "2871",
+    "name": "Sizing an air conditioner",
+    "file": "2871-hvac-sizing.apl",
+    "summary": "مثال 2871 — قدرة التكييف"
+  },
+  {
+    "number": "2872",
+    "name": "Estimating pipe",
+    "file": "2872-pipe-length.apl",
+    "summary": "مثال 2872 — طول المواسير"
+  },
+  {
+    "number": "2873",
+    "name": "Circuit load",
+    "file": "2873-circuit-load.apl",
+    "summary": "مثال 2873 — حمل الدائرة"
+  },
+  {
+    "number": "2874",
+    "name": "Package pricing per person",
+    "file": "2874-package-pricing.apl",
+    "summary": "مثال 2874 — سعر الباكدج"
+  },
+  {
+    "number": "2875",
+    "name": "Age categories at a club",
+    "file": "2875-age-category.apl",
+    "summary": "مثال 2875 — فئة السن في النادي"
+  },
+  {
+    "number": "2876",
+    "name": "Minibar reconciliation",
+    "file": "2876-minibar-check.apl",
+    "summary": "مثال 2876 — مطابقة الميني بار"
+  },
+  {
+    "number": "2877",
+    "name": "Table turns",
+    "file": "2877-table-turn.apl",
+    "summary": "مثال 2877 — دوران الترابيزة"
+  },
+  {
+    "number": "2878",
+    "name": "Driver shifts",
+    "file": "2878-driver-shift.apl",
+    "summary": "مثال 2878 — خطة ورديات السواقين"
+  },
+  {
+    "number": "2879",
+    "name": "Near-expiry discount",
+    "file": "2879-near-expiry-discount.apl",
+    "summary": "مثال 2879 — خصم قرب الانتهاء"
+  },
+  {
+    "number": "2880",
+    "name": "A batch price change",
+    "file": "2880-price-change-batch.apl",
+    "summary": "مثال 2880 — تحديث أسعار دفعة"
+  },
+  {
+    "number": "2881",
+    "name": "Location capacity",
+    "file": "2881-location-capacity.apl",
+    "summary": "مثال 2881 — سعة الموقع"
+  },
+  {
+    "number": "2882",
+    "name": "Weight mismatch",
+    "file": "2882-weight-mismatch.apl",
+    "summary": "مثال 2882 — اختلاف الوزن"
+  },
+  {
+    "number": "2883",
+    "name": "Freight insurance",
+    "file": "2883-freight-insurance.apl",
+    "summary": "مثال 2883 — تأمين الشحنة"
+  },
+  {
+    "number": "2884",
+    "name": "The declaration threshold",
+    "file": "2884-declaration-threshold.apl",
+    "summary": "مثال 2884 — حد الإقرار الجمركي"
+  },
+  {
+    "number": "2885",
+    "name": "The packing list",
+    "file": "2885-packing-list.apl",
+    "summary": "مثال 2885 — قايمة التعبئة"
+  },
+  {
+    "number": "2886",
+    "name": "A supplier scorecard",
+    "file": "2886-supplier-scorecard.apl",
+    "summary": "مثال 2886 — تقييم المورد"
+  },
+  {
+    "number": "2887",
+    "name": "On-time delivery rate",
+    "file": "2887-on-time-rate.apl",
+    "summary": "مثال 2887 — نسبة الالتزام بالمواعيد"
+  },
+  {
+    "number": "2888",
+    "name": "Purchase order approval",
+    "file": "2888-po-approval.apl",
+    "summary": "مثال 2888 — اعتماد أمر الشراء"
+  },
+  {
+    "number": "2889",
+    "name": "Goods receipt discrepancy",
+    "file": "2889-goods-receipt-diff.apl",
+    "summary": "مثال 2889 — فرق الاستلام"
+  },
+  {
+    "number": "2890",
+    "name": "Three-way match",
+    "file": "2890-three-way-match.apl",
+    "summary": "مثال 2890 — المطابقة الثلاثية"
+  },
+  {
+    "number": "2891",
+    "name": "A payment run",
+    "file": "2891-payment-run.apl",
+    "summary": "مثال 2891 — دفعة السداد"
+  },
+  {
+    "number": "2892",
+    "name": "Cash forecast",
+    "file": "2892-cash-forecast.apl",
+    "summary": "مثال 2892 — توقع الكاش"
+  },
+  {
+    "number": "2893",
+    "name": "Budget variance",
+    "file": "2893-budget-variance.apl",
+    "summary": "مثال 2893 — انحراف الميزانية"
+  },
+  {
+    "number": "2894",
+    "name": "Allocating shared costs",
+    "file": "2894-cost-allocation.apl",
+    "summary": "مثال 2894 — توزيع التكاليف"
+  },
+  {
+    "number": "2895",
+    "name": "Depreciation",
+    "file": "2895-depreciation.apl",
+    "summary": "مثال 2895 — الإهلاك"
   }
 ]
