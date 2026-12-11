@@ -17368,5 +17368,245 @@
     "name": "Depreciation",
     "file": "2895-depreciation.apl",
     "summary": "مثال 2895 — الإهلاك"
+  },
+  {
+    "number": "2896",
+    "name": "Excess waiver",
+    "file": "2896-excess-waiver.apl",
+    "summary": "مثال 2896 — التنازل عن التحمّل"
+  },
+  {
+    "number": "2897",
+    "name": "Warranty extension",
+    "file": "2897-warranty-extension.apl",
+    "summary": "مثال 2897 — تمديد الضمان"
+  },
+  {
+    "number": "2898",
+    "name": "Overage billing",
+    "file": "2898-overage-billing.apl",
+    "summary": "مثال 2898 — فاتورة التجاوز"
+  },
+  {
+    "number": "2899",
+    "name": "API quota alert",
+    "file": "2899-quota-alert.apl",
+    "summary": "مثال 2899 — تنبيه الحصة"
+  },
+  {
+    "number": "2900",
+    "name": "Support coverage",
+    "file": "2900-support-hours.apl",
+    "summary": "مثال 2900 — ساعات الدعم"
+  },
+  {
+    "number": "2901",
+    "name": "Shift handover",
+    "file": "2901-shift-handover.apl",
+    "summary": "مثال 2901 — تسليم الوردية"
+  },
+  {
+    "number": "2902",
+    "name": "The maintenance log",
+    "file": "2902-maintenance-log.apl",
+    "summary": "مثال 2902 — سجل الصيانة"
+  },
+  {
+    "number": "2903",
+    "name": "Batch yield",
+    "file": "2903-batch-yield.apl",
+    "summary": "مثال 2903 — تصافي الدفعة"
+  },
+  {
+    "number": "2904",
+    "name": "Quality control sample",
+    "file": "2904-qc-sample.apl",
+    "summary": "مثال 2904 — عينة الفحص"
+  },
+  {
+    "number": "2905",
+    "name": "Defect rate per thousand",
+    "file": "2905-defect-rate.apl",
+    "summary": "مثال 2905 — معدل العيوب"
+  },
+  {
+    "number": "2906",
+    "name": "Rework cost",
+    "file": "2906-rework-cost.apl",
+    "summary": "مثال 2906 — تكلفة إعادة التشغيل"
+  },
+  {
+    "number": "2907",
+    "name": "Scrap rate",
+    "file": "2907-scrap-rate.apl",
+    "summary": "مثال 2907 — نسبة الهالك"
+  },
+  {
+    "number": "2908",
+    "name": "Machine availability",
+    "file": "2908-availability.apl",
+    "summary": "مثال 2908 — جاهزية الماكينة"
+  },
+  {
+    "number": "2909",
+    "name": "Downtime log",
+    "file": "2909-downtime-log.apl",
+    "summary": "مثال 2909 — سجل السجل_التوقف"
+  },
+  {
+    "number": "2910",
+    "name": "Spare part lead time",
+    "file": "2910-spare-lead-time.apl",
+    "summary": "مثال 2910 — مدة توريد قطعة الغيار"
+  },
+  {
+    "number": "2911",
+    "name": "Lead time drift",
+    "file": "2911-lead-time-drift.apl",
+    "summary": "مثال 2911 — تغير مدة التوريد"
+  },
+  {
+    "number": "2912",
+    "name": "Incident rate",
+    "file": "2912-incident-rate.apl",
+    "summary": "مثال 2912 — معدل الحوادث"
+  },
+  {
+    "number": "2913",
+    "name": "Lost time days",
+    "file": "2913-lost-time.apl",
+    "summary": "مثال 2913 — أيام التوقف بسبب الإصابة"
+  },
+  {
+    "number": "2914",
+    "name": "Issuing PPE",
+    "file": "2914-ppe-issue.apl",
+    "summary": "مثال 2914 — صرف أدوات الوقاية"
+  },
+  {
+    "number": "2915",
+    "name": "The training matrix",
+    "file": "2915-training-matrix.apl",
+    "summary": "مثال 2915 — مصفوفة التدريب"
+  },
+  {
+    "number": "2916",
+    "name": "A production plan",
+    "file": "2916-production-plan.apl",
+    "summary": "مثال 2916 — خطة الإنتاج"
+  },
+  {
+    "number": "2917",
+    "name": "Changeover time",
+    "file": "2917-changeover.apl",
+    "summary": "مثال 2917 — وقت التغيير"
+  },
+  {
+    "number": "2918",
+    "name": "Line balancing",
+    "file": "2918-line-balancing.apl",
+    "summary": "مثال 2918 — موازنة الخط"
+  },
+  {
+    "number": "2919",
+    "name": "Shift target",
+    "file": "2919-shift-target.apl",
+    "summary": "مثال 2919 — هدف الوردية"
+  },
+  {
+    "number": "2920",
+    "name": "Overtime needed",
+    "file": "2920-overtime-needed.apl",
+    "summary": "مثال 2920 — الساعات الإضافية المطلوبة"
+  },
+  {
+    "number": "2921",
+    "name": "Material requirement",
+    "file": "2921-bom-requirement.apl",
+    "summary": "مثال 2921 — احتياج المكونات"
+  },
+  {
+    "number": "2922",
+    "name": "BOM cost roll-up",
+    "file": "2922-bom-cost.apl",
+    "summary": "مثال 2922 — تكلفة المكونات"
+  },
+  {
+    "number": "2923",
+    "name": "Scrap allowance in a BOM",
+    "file": "2923-bom-scrap.apl",
+    "summary": "مثال 2923 — هالك المكونات"
+  },
+  {
+    "number": "2924",
+    "name": "What to buy now",
+    "file": "2924-purchase-requirement.apl",
+    "summary": "مثال 2924 — احتياج الشراء"
+  },
+  {
+    "number": "2925",
+    "name": "Safety stock",
+    "file": "2925-safety-stock.apl",
+    "summary": "مثال 2925 — مخزون الأمان"
+  },
+  {
+    "number": "2926",
+    "name": "Order quantity",
+    "file": "2926-order-quantity.apl",
+    "summary": "مثال 2926 — كمية الطلب"
+  },
+  {
+    "number": "2927",
+    "name": "Picking accuracy",
+    "file": "2927-pick-accuracy.apl",
+    "summary": "مثال 2927 — دقة الالتقاط"
+  },
+  {
+    "number": "2928",
+    "name": "Route capacity",
+    "file": "2928-route-capacity.apl",
+    "summary": "مثال 2928 — سعة خط التوصيل"
+  },
+  {
+    "number": "2929",
+    "name": "Dock slots",
+    "file": "2929-dock-slots.apl",
+    "summary": "مثال 2929 — مواعيد الأرصفة"
+  },
+  {
+    "number": "2930",
+    "name": "Consolidating by destination",
+    "file": "2930-shipment-consolidation.apl",
+    "summary": "مثال 2930 — تجميع الشحنات بالوجهة"
+  },
+  {
+    "number": "2931",
+    "name": "Customs broker fee",
+    "file": "2931-broker-fee.apl",
+    "summary": "مثال 2931 — أتعاب المخلص"
+  },
+  {
+    "number": "2932",
+    "name": "Chargeable weight tiers",
+    "file": "2932-chargeable-tiers.apl",
+    "summary": "مثال 2932 — شرائح الوزن المحتسب"
+  },
+  {
+    "number": "2933",
+    "name": "A damage claim",
+    "file": "2933-damage-claim.apl",
+    "summary": "مثال 2933 — مطالبة تلف"
+  },
+  {
+    "number": "2934",
+    "name": "Delivery exceptions",
+    "file": "2934-exception-log.apl",
+    "summary": "مثال 2934 — سجل استثناءات التسليم"
+  },
+  {
+    "number": "2935",
+    "name": "Delivery promise",
+    "file": "2935-delivery-promise.apl",
+    "summary": "مثال 2935 — وعد التسليم"
   }
 ]
