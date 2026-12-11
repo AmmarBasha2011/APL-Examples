@@ -179,3 +179,45 @@
 | قد (حرف التحقيق) | 2438 |
 | تقدير وقت الانتظار | ticket queue wait time |
 | تراكم الكوبونات | 2483 |
+
+## دفعة 2536-2575 (المسودة الأولى)
+
+كتبت 40 مثال، وبعدين قارنتهم بالمكتبة: 32 كانوا بيعيدوا درس موجود بالفعل.
+اللي فضل اتنقل لـ 2536-2543. الجدول ده للسجل.
+
+| الفكرة المرفوضة | المثال الموجود |
+| --- | --- |
+| أفضل فرع (اسم التفضيل بأل) | The superlative with the definite article |
+| الفعل المضعف | The doubled verb |
+| توحيد الهمزات للبحث | Normalizing hamza for comparison |
+| همزة الوصل في قايمة كلمات | Hamzat al-wasl in the imperative |
+| لا الناهية مقابل لم | Arabic negation words |
+| نون التوكيد | The nun of emphasis |
+| التعجب ما أفعل | Exclamation with ma af'ala |
+| مطابقة العدد للمعدود | pluralize count with noun rules |
+| النداء يا/أيها | The vocative particle |
+| الاسم الموصول | Relative pronouns |
+| اسم الإشارة | Demonstratives |
+| المثنى في الإضافة | The Arabic dual form |
+| جمع المذكر السالم | The sound masculine plural |
+| جمع المؤنث السالم | The sound feminine plural |
+| الأسماء الخمسة | The five nouns |
+| جواب الشرط | Conditional with idha |
+| حذف القسم | Oaths |
+| الاستثناء بإلا | Exception with illa |
+| التمييز بعد العدد | Specification by a following noun |
+| المفعول المطلق | The absolute object |
+| الحال | The circumstantial accusative |
+| البدل | Explanatory apposition |
+| التوكيد بنفس وعين | Particles of emphasis |
+| أدوات النفي والزمن | Arabic negation words |
+| المبني للمجهول | The passive voice |
+| اسم الفاعل | The active participle |
+| اسم المفعول | The passive participle |
+| اسم المكان | The place noun |
+| العدد الترتيبي | Arabic ordinal numbers |
+| العدد بالحروف | number to words |
+| اسم الآلة | The instrument noun |
+| جمع التكسير | Broken plurals from a table |
+
+| اسم الجمع والوحدة | حذفت في مراجعة المتعلم (عرض وزن مش حل مشكلة) |
