@@ -17608,5 +17608,245 @@
     "name": "Delivery promise",
     "file": "2935-delivery-promise.apl",
     "summary": "مثال 2935 — وعد التسليم"
+  },
+  {
+    "number": "2936",
+    "name": "The pickup window",
+    "file": "2936-pickup-window.apl",
+    "summary": "مثال 2936 — نافذة الاستلام"
+  },
+  {
+    "number": "2937",
+    "name": "Putting an order on hold",
+    "file": "2937-hold-order.apl",
+    "summary": "مثال 2937 — تعليق الطلب"
+  },
+  {
+    "number": "2938",
+    "name": "Backorder ETA",
+    "file": "2938-backorder-eta.apl",
+    "summary": "مثال 2938 — ميعاد الطلب المؤجل"
+  },
+  {
+    "number": "2939",
+    "name": "Substituting an item",
+    "file": "2939-substitution.apl",
+    "summary": "مثال 2939 — بديل في الطلب"
+  },
+  {
+    "number": "2940",
+    "name": "Delivery note numbering",
+    "file": "2940-delivery-note-number.apl",
+    "summary": "مثال 2940 — ترقيم إذن التسليم"
+  },
+  {
+    "number": "2941",
+    "name": "A partial shipment",
+    "file": "2941-partial-shipment.apl",
+    "summary": "مثال 2941 — شحن جزئي"
+  },
+  {
+    "number": "2942",
+    "name": "Invoice from an order",
+    "file": "2942-invoice-from-order.apl",
+    "summary": "مثال 2942 — فاتورة من الطلب"
+  },
+  {
+    "number": "2943",
+    "name": "A credit note",
+    "file": "2943-credit-note.apl",
+    "summary": "مثال 2943 — إشعار دائن"
+  },
+  {
+    "number": "2944",
+    "name": "A debit note",
+    "file": "2944-debit-note.apl",
+    "summary": "مثال 2944 — إشعار مدين"
+  },
+  {
+    "number": "2945",
+    "name": "A statement of account",
+    "file": "2945-statement-of-account.apl",
+    "summary": "مثال 2945 — كشف حساب"
+  },
+  {
+    "number": "2946",
+    "name": "An ageing summary",
+    "file": "2946-aging-report.apl",
+    "summary": "مثال 2946 — تقرير الأعمار"
+  },
+  {
+    "number": "2947",
+    "name": "A dunning letter",
+    "file": "2947-dunning-letter.apl",
+    "summary": "مثال 2947 — خطاب مطالبة"
+  },
+  {
+    "number": "2948",
+    "name": "A payment plan",
+    "file": "2948-payment-plan.apl",
+    "summary": "مثال 2948 — خطة سداد"
+  },
+  {
+    "number": "2949",
+    "name": "Writing off a debt",
+    "file": "2949-write-off.apl",
+    "summary": "مثال 2949 — شطب الدين"
+  },
+  {
+    "number": "2950",
+    "name": "A credit limit",
+    "file": "2950-credit-limit.apl",
+    "summary": "مثال 2950 — حد الائتمان"
+  },
+  {
+    "number": "2951",
+    "name": "Putting an account on stop",
+    "file": "2951-hold-credit.apl",
+    "summary": "مثال 2951 — إيقاف الائتمان"
+  },
+  {
+    "number": "2952",
+    "name": "A price agreement",
+    "file": "2952-price-agreement.apl",
+    "summary": "مثال 2952 — اتفاقية سعر"
+  },
+  {
+    "number": "2953",
+    "name": "An annual volume rebate",
+    "file": "2953-volume-rebate.apl",
+    "summary": "مثال 2953 — خصم الكمية السنوي"
+  },
+  {
+    "number": "2954",
+    "name": "Terminating a contract",
+    "file": "2954-contract-termination.apl",
+    "summary": "مثال 2954 — إنهاء العقد"
+  },
+  {
+    "number": "2955",
+    "name": "Force majeure",
+    "file": "2955-force-majeure.apl",
+    "summary": "مثال 2955 — القوة القاهرة"
+  },
+  {
+    "number": "2956",
+    "name": "An SLA report",
+    "file": "2956-sla-report.apl",
+    "summary": "مثال 2956 — تقرير الالتزام"
+  },
+  {
+    "number": "2957",
+    "name": "The penalty clause",
+    "file": "2957-penalty-clause.apl",
+    "summary": "مثال 2957 — شرط الغرامة"
+  },
+  {
+    "number": "2958",
+    "name": "A contractual warranty period",
+    "file": "2958-warranty-period.apl",
+    "summary": "مثال 2958 — مدة الضمان التعاقدي"
+  },
+  {
+    "number": "2959",
+    "name": "The retention release",
+    "file": "2959-retention-payment.apl",
+    "summary": "مثال 2959 — دفعة الضمان"
+  },
+  {
+    "number": "2960",
+    "name": "A variation order",
+    "file": "2960-variation-order.apl",
+    "summary": "مثال 2960 — أمر تغيير"
+  },
+  {
+    "number": "2961",
+    "name": "A progress claim",
+    "file": "2961-progress-claim.apl",
+    "summary": "مثال 2961 — مستخلص التقدم"
+  },
+  {
+    "number": "2962",
+    "name": "The defects liability period",
+    "file": "2962-defect-liability.apl",
+    "summary": "مثال 2962 — فترة المسؤولية عن العيوب"
+  },
+  {
+    "number": "2963",
+    "name": "The handover pack",
+    "file": "2963-handover-pack.apl",
+    "summary": "مثال 2963 — ملف التسليم"
+  },
+  {
+    "number": "2964",
+    "name": "A snag list",
+    "file": "2964-snag-list.apl",
+    "summary": "مثال 2964 — قايمة الملاحظات"
+  },
+  {
+    "number": "2965",
+    "name": "A bill of quantities",
+    "file": "2965-bill-of-quantities.apl",
+    "summary": "مثال 2965 — جدول الكميات"
+  },
+  {
+    "number": "2966",
+    "name": "A contract summary",
+    "file": "2966-contract-summary.apl",
+    "summary": "مثال 2966 — ملخص العقد"
+  },
+  {
+    "number": "2967",
+    "name": "Contract signatures",
+    "file": "2967-signature-check.apl",
+    "summary": "مثال 2967 — توقيعات العقد"
+  },
+  {
+    "number": "2968",
+    "name": "An NDA check",
+    "file": "2968-nda-check.apl",
+    "summary": "مثال 2968 — اتفاقية السرية"
+  },
+  {
+    "number": "2969",
+    "name": "Licence terms",
+    "file": "2969-license-terms.apl",
+    "summary": "مثال 2969 — شروط الترخيص"
+  },
+  {
+    "number": "2970",
+    "name": "The right to audit",
+    "file": "2970-audit-right.apl",
+    "summary": "مثال 2970 — حق المراجعة"
+  },
+  {
+    "number": "2971",
+    "name": "Source code escrow",
+    "file": "2971-escrow-check.apl",
+    "summary": "مثال 2971 — حساب الضمان"
+  },
+  {
+    "number": "2972",
+    "name": "Support tiers",
+    "file": "2972-support-tier.apl",
+    "summary": "مثال 2972 — مستوى الدعم"
+  },
+  {
+    "number": "2973",
+    "name": "Uptime credits",
+    "file": "2973-uptime-credit.apl",
+    "summary": "مثال 2973 — تعويض التوقف"
+  },
+  {
+    "number": "2974",
+    "name": "Notice of non-renewal",
+    "file": "2974-renewal-notice-days.apl",
+    "summary": "مثال 2974 — إخطار عدم التجديد"
+  },
+  {
+    "number": "2975",
+    "name": "Negotiating payment terms",
+    "file": "2975-payment-terms-negotiation.apl",
+    "summary": "مثال 2975 — تفاوض مدة السداد"
   }
 ]
