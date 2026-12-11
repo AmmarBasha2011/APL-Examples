@@ -14488,5 +14488,245 @@
     "name": "Monthly summary",
     "file": "2415-monthly-summary.apl",
     "summary": "مثال 2415 — ملخص الشهر"
+  },
+  {
+    "number": "2416",
+    "name": "The causal adjective",
+    "file": "2416-naat-sababi.apl",
+    "summary": "مثال 2416 — النعت السببي"
+  },
+  {
+    "number": "2417",
+    "name": "Explanatory apposition",
+    "file": "2417-atf-bayan.apl",
+    "summary": "مثال 2417 — عطف البيان"
+  },
+  {
+    "number": "2418",
+    "name": "Verb-like nouns",
+    "file": "2418-asma-afal.apl",
+    "summary": "مثال 2418 — أسماء الأفعال"
+  },
+  {
+    "number": "2419",
+    "name": "Sound nouns",
+    "file": "2419-asma-aswat.apl",
+    "summary": "مثال 2419 — أسماء الأصوات"
+  },
+  {
+    "number": "2420",
+    "name": "The industrial masdar",
+    "file": "2420-masdar-sinai.apl",
+    "summary": "مثال 2420 — المصدر الصناعي"
+  },
+  {
+    "number": "2421",
+    "name": "Verbal annexation",
+    "file": "2421-idafa-lafziya.apl",
+    "summary": "مثال 2421 — الإضافة اللفظية"
+  },
+  {
+    "number": "2422",
+    "name": "The redundant article",
+    "file": "2422-al-zayda.apl",
+    "summary": "مثال 2422 — أل الزائدة"
+  },
+  {
+    "number": "2423",
+    "name": "Redundant prepositions",
+    "file": "2423-jar-zayid.apl",
+    "summary": "مثال 2423 — حروف الجر الزائدة"
+  },
+  {
+    "number": "2424",
+    "name": "Praise and blame",
+    "file": "2424-madh-dhamm.apl",
+    "summary": "مثال 2424 — المدح والذم"
+  },
+  {
+    "number": "2425",
+    "name": "Specification by a following noun",
+    "file": "2425-ikhtisas.apl",
+    "summary": "مثال 2425 — الاختصاص"
+  },
+  {
+    "number": "2426",
+    "name": "Warning and urging",
+    "file": "2426-tahdhir.apl",
+    "summary": "مثال 2426 — التحذير والإغراء"
+  },
+  {
+    "number": "2427",
+    "name": "Appeal for help",
+    "file": "2427-istighatha.apl",
+    "summary": "مثال 2427 — الاستغاثة"
+  },
+  {
+    "number": "2428",
+    "name": "Lamentation",
+    "file": "2428-nida-mandub.apl",
+    "summary": "مثال 2428 — الندبة"
+  },
+  {
+    "number": "2429",
+    "name": "Tarkheem: shortening a vocative",
+    "file": "2429-tarkhim.apl",
+    "summary": "مثال 2429 — الترخيم"
+  },
+  {
+    "number": "2430",
+    "name": "Yes/no questioning",
+    "file": "2430-istifham-tasdiqi.apl",
+    "summary": "مثال 2430 — الاستفهام التصديقي"
+  },
+  {
+    "number": "2431",
+    "name": "Fronting the subject",
+    "file": "2431-mubtada-muqaddam.apl",
+    "summary": "مثال 2431 — تقديم المبتدأ"
+  },
+  {
+    "number": "2432",
+    "name": "Fronting the predicate",
+    "file": "2432-khabar-muqaddam.apl",
+    "summary": "مثال 2432 — تقديم الخبر"
+  },
+  {
+    "number": "2433",
+    "name": "A clause in a grammatical position",
+    "file": "2433-jumlah-mahall.apl",
+    "summary": "مثال 2433 — الجملة في محل إعرابي"
+  },
+  {
+    "number": "2434",
+    "name": "An adjective that is a clause",
+    "file": "2434-sifa-jumla.apl",
+    "summary": "مثال 2434 — الصفة جملة"
+  },
+  {
+    "number": "2435",
+    "name": "The specifier of relation",
+    "file": "2435-tamyeez-nisba.apl",
+    "summary": "مثال 2435 — تمييز النسبة"
+  },
+  {
+    "number": "2436",
+    "name": "The object of accompaniment",
+    "file": "2436-mafool-maah.apl",
+    "summary": "مثال 2436 — المفعول معه"
+  },
+  {
+    "number": "2437",
+    "name": "Indefinite vocative",
+    "file": "2437-munada-nakira.apl",
+    "summary": "مثال 2437 — المنادى النكرة"
+  },
+  {
+    "number": "2438",
+    "name": "Particles of emphasis",
+    "file": "2438-harf-tahqiq.apl",
+    "summary": "مثال 2438 — حروف التحقيق"
+  },
+  {
+    "number": "2439",
+    "name": "Gym membership",
+    "file": "2439-gym-membership.apl",
+    "summary": "مثال 2439 — اشتراك الجيم"
+  },
+  {
+    "number": "2440",
+    "name": "A reading plan",
+    "file": "2440-reading-plan.apl",
+    "summary": "مثال 2440 — خطة قراءة كتاب"
+  },
+  {
+    "number": "2441",
+    "name": "School fees in installments",
+    "file": "2441-school-fees.apl",
+    "summary": "مثال 2441 — أقساط المصاريف الدراسية"
+  },
+  {
+    "number": "2442",
+    "name": "Wedding budget",
+    "file": "2442-wedding-budget.apl",
+    "summary": "مثال 2442 — ميزانية فرح"
+  },
+  {
+    "number": "2443",
+    "name": "Car maintenance schedule",
+    "file": "2443-car-maintenance.apl",
+    "summary": "مثال 2443 — جدول صيانة العربية"
+  },
+  {
+    "number": "2444",
+    "name": "Reaching a savings target",
+    "file": "2444-savings-target.apl",
+    "summary": "مثال 2444 — الوصول لهدف ادخار"
+  },
+  {
+    "number": "2445",
+    "name": "Data plan usage",
+    "file": "2445-data-usage.apl",
+    "summary": "مثال 2445 — استهلاك الباقة"
+  },
+  {
+    "number": "2446",
+    "name": "Laundry schedule",
+    "file": "2446-laundry-schedule.apl",
+    "summary": "مثال 2446 — جدول الغسيل"
+  },
+  {
+    "number": "2447",
+    "name": "Medicine reminders",
+    "file": "2447-medicine-reminder.apl",
+    "summary": "مثال 2447 — مواعيد الدواء"
+  },
+  {
+    "number": "2448",
+    "name": "Watering plants",
+    "file": "2448-plant-watering.apl",
+    "summary": "مثال 2448 — ري النباتات"
+  },
+  {
+    "number": "2449",
+    "name": "Exam timetable",
+    "file": "2449-exam-timetable.apl",
+    "summary": "مثال 2449 — جدول امتحانات"
+  },
+  {
+    "number": "2450",
+    "name": "Library due dates",
+    "file": "2450-library-due.apl",
+    "summary": "مثال 2450 — موعد إرجاع الكتب"
+  },
+  {
+    "number": "2451",
+    "name": "Shipping days",
+    "file": "2451-tracking-days.apl",
+    "summary": "مثال 2451 — أيام الشحن"
+  },
+  {
+    "number": "2452",
+    "name": "Birthday reminders",
+    "file": "2452-birthday-reminder.apl",
+    "summary": "مثال 2452 — تذكير بأعياد الميلاد"
+  },
+  {
+    "number": "2453",
+    "name": "Pet feeding schedule",
+    "file": "2453-pet-feeding.apl",
+    "summary": "مثال 2453 — وجبات الحيوان الأليف"
+  },
+  {
+    "number": "2454",
+    "name": "Subscription renewals",
+    "file": "2454-subscription-renewals.apl",
+    "summary": "مثال 2454 — تجديد الاشتراكات"
+  },
+  {
+    "number": "2455",
+    "name": "Weekly meal plan",
+    "file": "2455-week-meal-plan.apl",
+    "summary": "مثال 2455 — خطة أكل الأسبوع"
   }
 ]
