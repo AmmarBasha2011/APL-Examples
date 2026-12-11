@@ -15928,5 +15928,245 @@
     "name": "A late-delivery penalty",
     "file": "2655-contract-penalty.apl",
     "summary": "مثال 2655 — غرامة التأخير في العقد"
+  },
+  {
+    "number": "2656",
+    "name": "Cinema ticket price",
+    "file": "2656-cinema-pricing.apl",
+    "summary": "مثال 2656 — سعر تذكرة السينما"
+  },
+  {
+    "number": "2657",
+    "name": "Housekeeping order",
+    "file": "2657-housekeeping.apl",
+    "summary": "مثال 2657 — ترتيب تنظيف الغرف"
+  },
+  {
+    "number": "2658",
+    "name": "Catering for an event",
+    "file": "2658-catering-quote.apl",
+    "summary": "مثال 2658 — عرض تموين حفلة"
+  },
+  {
+    "number": "2659",
+    "name": "Screening applicants",
+    "file": "2659-screening-score.apl",
+    "summary": "مثال 2659 — فرز المتقدمين"
+  },
+  {
+    "number": "2660",
+    "name": "Scoring bids",
+    "file": "2660-bid-evaluation.apl",
+    "summary": "مثال 2660 — تقييم العروض"
+  },
+  {
+    "number": "2661",
+    "name": "Collection days by zone",
+    "file": "2661-waste-route.apl",
+    "summary": "مثال 2661 — أيام جمع القمامة"
+  },
+  {
+    "number": "2662",
+    "name": "Overdue safety inspections",
+    "file": "2662-inspection-overdue.apl",
+    "summary": "مثال 2662 — فحص السلامة المتأخر"
+  },
+  {
+    "number": "2663",
+    "name": "Food cost of a dish",
+    "file": "2663-food-cost.apl",
+    "summary": "مثال 2663 — تكلفة الطبق"
+  },
+  {
+    "number": "2664",
+    "name": "Bus capacity",
+    "file": "2664-bus-capacity.apl",
+    "summary": "مثال 2664 — سعة أتوبيس المدرسة"
+  },
+  {
+    "number": "2665",
+    "name": "When the next vaccine is due",
+    "file": "2665-immunization-due.apl",
+    "summary": "مثال 2665 — موعد التطعيم"
+  },
+  {
+    "number": "2666",
+    "name": "League points table",
+    "file": "2666-league-table.apl",
+    "summary": "مثال 2666 — جدول الدوري"
+  },
+  {
+    "number": "2667",
+    "name": "A vet reminder",
+    "file": "2667-vaccine-reminder.apl",
+    "summary": "مثال 2667 — تذكير التطعيم البيطري"
+  },
+  {
+    "number": "2668",
+    "name": "Lessons left in a package",
+    "file": "2668-lesson-package.apl",
+    "summary": "مثال 2668 — باقي حصص التعليم"
+  },
+  {
+    "number": "2669",
+    "name": "A permit fee by area",
+    "file": "2669-permit-fee.apl",
+    "summary": "مثال 2669 — رسوم ترخيص"
+  },
+  {
+    "number": "2670",
+    "name": "Price per square metre",
+    "file": "2670-price-per-meter.apl",
+    "summary": "مثال 2670 — سعر المتر في الإعلان"
+  },
+  {
+    "number": "2671",
+    "name": "Words per page",
+    "file": "2671-words-per-page.apl",
+    "summary": "مثال 2671 — كلمات الصفحة"
+  },
+  {
+    "number": "2672",
+    "name": "Editorial style checks",
+    "file": "2672-style-check.apl",
+    "summary": "مثال 2672 — فحص أسلوب التحرير"
+  },
+  {
+    "number": "2673",
+    "name": "Freezing a membership",
+    "file": "2673-membership-freeze.apl",
+    "summary": "مثال 2673 — تجميد الاشتراك"
+  },
+  {
+    "number": "2674",
+    "name": "Age rating check",
+    "file": "2674-age-rating.apl",
+    "summary": "مثال 2674 — تصنيف الأعمار"
+  },
+  {
+    "number": "2675",
+    "name": "Seasonal room rates",
+    "file": "2675-season-rate.apl",
+    "summary": "مثال 2675 — سعر الغرفة في الموسم"
+  },
+  {
+    "number": "2676",
+    "name": "The check-in cutoff",
+    "file": "2676-checkin-cutoff.apl",
+    "summary": "مثال 2676 — آخر ميعاد لتسجيل الوصول"
+  },
+  {
+    "number": "2677",
+    "name": "Compensation when a hotel walks a guest",
+    "file": "2677-overbooking-walk.apl",
+    "summary": "مثال 2677 — تعويض الحجز الزايد"
+  },
+  {
+    "number": "2678",
+    "name": "Cash-on-delivery remittance",
+    "file": "2678-cod-remittance.apl",
+    "summary": "مثال 2678 — توريد التحصيل"
+  },
+  {
+    "number": "2679",
+    "name": "A wholesale minimum order",
+    "file": "2679-minimum-order.apl",
+    "summary": "مثال 2679 — الحد الأدنى للطلب"
+  },
+  {
+    "number": "2680",
+    "name": "Retrying a failed payment",
+    "file": "2680-dunning-retries.apl",
+    "summary": "مثال 2680 — محاولات التحصيل"
+  },
+  {
+    "number": "2681",
+    "name": "Prorating seats mid-cycle",
+    "file": "2681-seat-proration.apl",
+    "summary": "مثال 2681 — حساب المقاعد بالنسبة"
+  },
+  {
+    "number": "2682",
+    "name": "Budget pacing",
+    "file": "2682-budget-pacing.apl",
+    "summary": "مثال 2682 — صرف الميزانية"
+  },
+  {
+    "number": "2683",
+    "name": "Gaps in a content calendar",
+    "file": "2683-content-gap.apl",
+    "summary": "مثال 2683 — فجوات خطة المحتوى"
+  },
+  {
+    "number": "2684",
+    "name": "Reopen rate",
+    "file": "2684-reopen-rate.apl",
+    "summary": "مثال 2684 — نسبة إعادة فتح التذاكر"
+  },
+  {
+    "number": "2685",
+    "name": "Where a pallet goes",
+    "file": "2685-putaway.apl",
+    "summary": "مثال 2685 — مكان التخزين"
+  },
+  {
+    "number": "2686",
+    "name": "Maintenance due",
+    "file": "2686-maintenance-due.apl",
+    "summary": "مثال 2686 — صيانة العربية"
+  },
+  {
+    "number": "2687",
+    "name": "Fuel cost per trip",
+    "file": "2687-fuel-cost.apl",
+    "summary": "مثال 2687 — تكلفة الوقود"
+  },
+  {
+    "number": "2688",
+    "name": "Driving hours",
+    "file": "2688-driver-hours.apl",
+    "summary": "مثال 2688 — ساعات السواقة"
+  },
+  {
+    "number": "2689",
+    "name": "Toll cost for a trip",
+    "file": "2689-toll-cost.apl",
+    "summary": "مثال 2689 — تكلفة الكارتة"
+  },
+  {
+    "number": "2690",
+    "name": "Resetting a no-claims record",
+    "file": "2690-no-claims-reset.apl",
+    "summary": "مثال 2690 — إعادة تعيين سنوات بدون حوادث"
+  },
+  {
+    "number": "2691",
+    "name": "A uniform order",
+    "file": "2691-uniform-order.apl",
+    "summary": "مثال 2691 — طلب الزي المدرسي"
+  },
+  {
+    "number": "2692",
+    "name": "Consent for a school trip",
+    "file": "2692-trip-consent.apl",
+    "summary": "مثال 2692 — موافقة الرحلة"
+  },
+  {
+    "number": "2693",
+    "name": "Allocating an acquisition budget",
+    "file": "2693-acquisition-budget.apl",
+    "summary": "مثال 2693 — توزيع ميزانية الشراء"
+  },
+  {
+    "number": "2694",
+    "name": "A group discount",
+    "file": "2694-group-discount.apl",
+    "summary": "مثال 2694 — خصم المجموعة"
+  },
+  {
+    "number": "2695",
+    "name": "Parking fee",
+    "file": "2695-parking-fee.apl",
+    "summary": "مثال 2695 — سعر الانتظار"
   }
 ]
