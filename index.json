@@ -14020,5 +14020,239 @@
     "name": "A full date in Arabic",
     "file": "2337-ordinal-date-full.apl",
     "summary": "مثال 2337 — تاريخ كامل بالعربي"
+  },
+  {
+    "number": "2338",
+    "name": "The feminine ta in verbs",
+    "file": "2338-feminine-ta-verb.apl",
+    "summary": "مثال 2338 — تاء التأنيث في الفعل"
+  },
+  {
+    "number": "2339",
+    "name": "Hamzat al-wasl in the imperative",
+    "file": "2339-hamzat-wasl.apl",
+    "summary": "مثال 2339 — همزة الوصل في الأمر"
+  },
+  {
+    "number": "2340",
+    "name": "The real adjective",
+    "file": "2340-naat.apl",
+    "summary": "مثال 2340 — النعت الحقيقي"
+  },
+  {
+    "number": "2341",
+    "name": "The appositive substitute",
+    "file": "2341-badal.apl",
+    "summary": "مثال 2341 — البدل"
+  },
+  {
+    "number": "2342",
+    "name": "The specifier",
+    "file": "2342-tamyeez.apl",
+    "summary": "مثال 2342 — التمييز"
+  },
+  {
+    "number": "2343",
+    "name": "The circumstantial accusative",
+    "file": "2343-haal.apl",
+    "summary": "مثال 2343 — الحال"
+  },
+  {
+    "number": "2344",
+    "name": "The absolute object",
+    "file": "2344-mafool-mutlaq.apl",
+    "summary": "مثال 2344 — المفعول المطلق"
+  },
+  {
+    "number": "2345",
+    "name": "The object of reason",
+    "file": "2345-mafool-liajlih.apl",
+    "summary": "مثال 2345 — المفعول لأجله"
+  },
+  {
+    "number": "2346",
+    "name": "Adverbs of time and place",
+    "file": "2346-zarf.apl",
+    "summary": "مثال 2346 — ظرف الزمان والمكان"
+  },
+  {
+    "number": "2347",
+    "name": "Coordination with waw",
+    "file": "2347-atf-waw.apl",
+    "summary": "مثال 2347 — العطف بالواو"
+  },
+  {
+    "number": "2348",
+    "name": "Verbal emphasis by repetition",
+    "file": "2348-tawkid-lafzi.apl",
+    "summary": "مثال 2348 — التوكيد اللفظي"
+  },
+  {
+    "number": "2349",
+    "name": "The five nouns",
+    "file": "2349-five-nouns.apl",
+    "summary": "مثال 2349 — الأسماء الخمسة"
+  },
+  {
+    "number": "2350",
+    "name": "The sound feminine plural",
+    "file": "2350-sound-feminine-plural.apl",
+    "summary": "مثال 2350 — جمع المؤنث السالم"
+  },
+  {
+    "number": "2351",
+    "name": "The sound masculine plural",
+    "file": "2351-sound-masculine-plural.apl",
+    "summary": "مثال 2351 — جمع المذكر السالم"
+  },
+  {
+    "number": "2352",
+    "name": "The five verb forms",
+    "file": "2352-five-verbs.apl",
+    "summary": "مثال 2352 — الأفعال الخمسة"
+  },
+  {
+    "number": "2353",
+    "name": "The final hamza",
+    "file": "2353-hamza-final.apl",
+    "summary": "مثال 2353 — الهمزة المتطرفة"
+  },
+  {
+    "number": "2354",
+    "name": "Length unit conversion",
+    "file": "2354-unit-length.apl",
+    "summary": "مثال 2354 — تحويل وحدات الطول"
+  },
+  {
+    "number": "2355",
+    "name": "Available appointment slots",
+    "file": "2355-slots.apl",
+    "summary": "مثال 2355 — فترات المواعيد المتاحة"
+  },
+  {
+    "number": "2356",
+    "name": "A weekly schedule",
+    "file": "2356-weekly-schedule.apl",
+    "summary": "مثال 2356 — جدول أسبوعي"
+  },
+  {
+    "number": "2357",
+    "name": "Invoice due date",
+    "file": "2357-due-date.apl",
+    "summary": "مثال 2357 — تاريخ استحقاق الفاتورة"
+  },
+  {
+    "number": "2358",
+    "name": "Lease end date",
+    "file": "2358-lease-end.apl",
+    "summary": "مثال 2358 — نهاية عقد الإيجار"
+  },
+  {
+    "number": "2359",
+    "name": "Leave balance",
+    "file": "2359-leave-days.apl",
+    "summary": "مثال 2359 — رصيد الإجازات"
+  },
+  {
+    "number": "2360",
+    "name": "Monthly fuel use",
+    "file": "2360-monthly-fuel.apl",
+    "summary": "مثال 2360 — استهلاك البنزين الشهري"
+  },
+  {
+    "number": "2361",
+    "name": "An overtime sheet",
+    "file": "2361-overtime-sheet.apl",
+    "summary": "مثال 2361 — كشف ساعات إضافية"
+  },
+  {
+    "number": "2362",
+    "name": "Class average",
+    "file": "2362-class-average.apl",
+    "summary": "مثال 2362 — متوسط الفصل"
+  },
+  {
+    "number": "2363",
+    "name": "Profit sharing by shares",
+    "file": "2363-profit-share.apl",
+    "summary": "مثال 2363 — توزيع الأرباح بالحصص"
+  },
+  {
+    "number": "2364",
+    "name": "Exception with illa",
+    "file": "2364-istithnaa.apl",
+    "summary": "مثال 2364 — الاستثناء بإلا"
+  },
+  {
+    "number": "2365",
+    "name": "Weekly working hours",
+    "file": "2365-weekly-hours.apl",
+    "summary": "مثال 2365 — ساعات العمل الأسبوعية"
+  },
+  {
+    "number": "2366",
+    "name": "Expenses grouped by category",
+    "file": "2366-expense-summary.apl",
+    "summary": "مثال 2366 — ملخص مصاريف بالتصنيف"
+  },
+  {
+    "number": "2367",
+    "name": "Comparing two bills",
+    "file": "2367-compare-bills.apl",
+    "summary": "مثال 2367 — مقارنة فاتورتين"
+  },
+  {
+    "number": "2368",
+    "name": "Electricity cost",
+    "file": "2368-kwh-cost.apl",
+    "summary": "مثال 2368 — تكلفة الكهرباء"
+  },
+  {
+    "number": "2369",
+    "name": "Average daily usage",
+    "file": "2369-daily-usage.apl",
+    "summary": "مثال 2369 — متوسط الاستهلاك اليومي"
+  },
+  {
+    "number": "2370",
+    "name": "Budget alert",
+    "file": "2370-budget-alert.apl",
+    "summary": "مثال 2370 — تنبيه الميزانية"
+  },
+  {
+    "number": "2371",
+    "name": "Attendance tally",
+    "file": "2371-attendance-tally.apl",
+    "summary": "مثال 2371 — حصر الحضور"
+  },
+  {
+    "number": "2372",
+    "name": "Converting grades to another scale",
+    "file": "2372-scale-grades.apl",
+    "summary": "مثال 2372 — تحويل الدرجات لمقياس تاني"
+  },
+  {
+    "number": "2373",
+    "name": "Ranking students",
+    "file": "2373-rank-students.apl",
+    "summary": "مثال 2373 — ترتيب الطلاب بالمركز"
+  },
+  {
+    "number": "2374",
+    "name": "Prize tiers",
+    "file": "2374-prize-tiers.apl",
+    "summary": "مثال 2374 — جوائز المراكز"
+  },
+  {
+    "number": "2375",
+    "name": "Annual subscription with a discount",
+    "file": "2375-annual-subscription.apl",
+    "summary": "مثال 2375 — اشتراك سنوي بخصم"
+  },
+  {
+    "number": "2376",
+    "name": "Comparing subscription plans",
+    "file": "2376-compare-plans.apl",
+    "summary": "مثال 2376 — مقارنة خطط اشتراك"
   }
 ]
