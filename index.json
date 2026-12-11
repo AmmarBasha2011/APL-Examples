@@ -12766,5 +12766,245 @@
     "name": "Distribute items round-robin",
     "file": "2128-round-robin-distribute.apl",
     "summary": "مثال 2128 — توزيع بالتناوب على مجموعات"
+  },
+  {
+    "number": "2129",
+    "name": "Truncating text at a word boundary",
+    "file": "2129-truncate-word.apl",
+    "summary": "مثال 2129 — قص النص عند حد كلمة"
+  },
+  {
+    "number": "2130",
+    "name": "Counting occurrences of a word",
+    "file": "2130-count-occurrences.apl",
+    "summary": "مثال 2130 — عد ظهور كلمة في نص"
+  },
+  {
+    "number": "2131",
+    "name": "Batch replacement with a table",
+    "file": "2131-multi-replace.apl",
+    "summary": "مثال 2131 — استبدال دفعة واحدة بجدول"
+  },
+  {
+    "number": "2132",
+    "name": "Filling placeholders from a dictionary",
+    "file": "2132-fill-template.apl",
+    "summary": "مثال 2132 — تعبئة نص من قاموس"
+  },
+  {
+    "number": "2133",
+    "name": "Extracting initials from a name",
+    "file": "2133-initials.apl",
+    "summary": "مثال 2133 — استخراج الحروف الأولى"
+  },
+  {
+    "number": "2134",
+    "name": "Splitting on several delimiters",
+    "file": "2134-split-multi.apl",
+    "summary": "مثال 2134 — تقسيم على أكثر من فاصل"
+  },
+  {
+    "number": "2135",
+    "name": "Aligning columns at fixed width",
+    "file": "2135-pad-columns.apl",
+    "summary": "مثال 2135 — اصطفاف أعمدة بعرض ثابت"
+  },
+  {
+    "number": "2136",
+    "name": "Building a CSV line safely",
+    "file": "2136-build-csv.apl",
+    "summary": "مثال 2136 — بناء سطر CSV بأمان"
+  },
+  {
+    "number": "2137",
+    "name": "Capitalizing after sentence ends",
+    "file": "2137-sentence-case.apl",
+    "summary": "مثال 2137 — تكبير أول حرف بعد النقطة"
+  },
+  {
+    "number": "2138",
+    "name": "Normalizing the Arabic comma",
+    "file": "2138-arabic-comma.apl",
+    "summary": "مثال 2138 — توحيد الفاصلة العربية"
+  },
+  {
+    "number": "2139",
+    "name": "Ta marbuta versus ha in comparison",
+    "file": "2139-ta-marbuta.apl",
+    "summary": "مثال 2139 — التاء المربوطة والهاء في المقارنة"
+  },
+  {
+    "number": "2140",
+    "name": "Alef maqsura versus ya",
+    "file": "2140-alef-maqsura.apl",
+    "summary": "مثال 2140 — الألف المقصورة والياء"
+  },
+  {
+    "number": "2141",
+    "name": "Sun letters and moon letters",
+    "file": "2141-sun-moon-letters.apl",
+    "summary": "مثال 2141 — الحروف الشمسية والقمرية"
+  },
+  {
+    "number": "2142",
+    "name": "The Arabic dual form",
+    "file": "2142-dual-forms.apl",
+    "summary": "مثال 2142 — المثنى في العربية"
+  },
+  {
+    "number": "2143",
+    "name": "Arabic ordinal numbers",
+    "file": "2143-arabic-ordinals.apl",
+    "summary": "مثال 2143 — الأعداد الترتيبية العربية"
+  },
+  {
+    "number": "2144",
+    "name": "Gregorian month names in Arabic",
+    "file": "2144-months-arabic.apl",
+    "summary": "مثال 2144 — أسماء الشهور الميلادية"
+  },
+  {
+    "number": "2145",
+    "name": "Decoding Franco-Arabic chat text",
+    "file": "2145-franco-arabic.apl",
+    "summary": "مثال 2145 — فك الشات العربي بالحروف اللاتينية"
+  },
+  {
+    "number": "2146",
+    "name": "The Arabic decimal and thousands separators",
+    "file": "2146-arabic-separators.apl",
+    "summary": "مثال 2146 — الفاصلة العشرية العربية"
+  },
+  {
+    "number": "2147",
+    "name": "Shadda doubles the letter",
+    "file": "2147-shadda.apl",
+    "summary": "مثال 2147 — الشدة بتضعف الحرف"
+  },
+  {
+    "number": "2148",
+    "name": "Detecting the direction of mixed text",
+    "file": "2148-direction-detect.apl",
+    "summary": "مثال 2148 — النص عربي ولا لاتيني؟"
+  },
+  {
+    "number": "2149",
+    "name": "Splitting compound Arabic names",
+    "file": "2149-compound-names.apl",
+    "summary": "مثال 2149 — فصل الأسماء المركبة"
+  },
+  {
+    "number": "2150",
+    "name": "Sorting by rhyme",
+    "file": "2150-rhyme-sort.apl",
+    "summary": "مثال 2150 — الترتيب بالقافية"
+  },
+  {
+    "number": "2151",
+    "name": "Relative time in Arabic",
+    "file": "2151-relative-time-arabic.apl",
+    "summary": "مثال 2151 — الوقت النسبي بالعربي"
+  },
+  {
+    "number": "2152",
+    "name": "Fractions in words",
+    "file": "2152-arabic-fractions.apl",
+    "summary": "مثال 2152 — الكسور بالكلمات"
+  },
+  {
+    "number": "2153",
+    "name": "Phrasing an amount in Arabic",
+    "file": "2153-currency-phrase.apl",
+    "summary": "مثال 2153 — صيغة المبلغ بالعربي"
+  },
+  {
+    "number": "2154",
+    "name": "Splitting Arabic text into sentences",
+    "file": "2154-split-sentences-arabic.apl",
+    "summary": "مثال 2154 — تقسيم النص لجمل"
+  },
+  {
+    "number": "2155",
+    "name": "Tokenizing Arabic words from punctuation",
+    "file": "2155-tokenize-arabic.apl",
+    "summary": "مثال 2155 — فصل الكلمات عن الترقيم"
+  },
+  {
+    "number": "2156",
+    "name": "Display width without diacritics",
+    "file": "2156-display-width.apl",
+    "summary": "مثال 2156 — عرض النص بدون تشكيل"
+  },
+  {
+    "number": "2157",
+    "name": "Shortening honorifics",
+    "file": "2157-honorifics.apl",
+    "summary": "مثال 2157 — اختصار الألقاب"
+  },
+  {
+    "number": "2158",
+    "name": "Names of the Arabic letters",
+    "file": "2158-letter-names.apl",
+    "summary": "مثال 2158 — أسماء الحروف العربية"
+  },
+  {
+    "number": "2159",
+    "name": "Arabic negation words",
+    "file": "2159-negation.apl",
+    "summary": "مثال 2159 — أدوات النفي"
+  },
+  {
+    "number": "2160",
+    "name": "Feminine plural with ta marbuta",
+    "file": "2160-taa-marbuta-plural.apl",
+    "summary": "مثال 2160 — جمع المؤنث بالتاء المربوطة"
+  },
+  {
+    "number": "2161",
+    "name": "Where the hamza sits",
+    "file": "2161-hamza-seats.apl",
+    "summary": "مثال 2161 — كرسي الهمزة"
+  },
+  {
+    "number": "2162",
+    "name": "Arabic keyboard mapping",
+    "file": "2162-keyboard-map.apl",
+    "summary": "مثال 2162 — خريطة الكيبورد العربي"
+  },
+  {
+    "number": "2163",
+    "name": "The Arabic percent sign",
+    "file": "2163-arabic-percent.apl",
+    "summary": "مثال 2163 — علامة النسبة العربية"
+  },
+  {
+    "number": "2164",
+    "name": "Marking a Hijri year",
+    "file": "2164-hijri-suffix.apl",
+    "summary": "مثال 2164 — السنة الهجرية والعلامة هـ"
+  },
+  {
+    "number": "2165",
+    "name": "Wrapping Arabic text at a width",
+    "file": "2165-word-wrap-arabic.apl",
+    "summary": "مثال 2165 — لف النص العربي بعرض"
+  },
+  {
+    "number": "2166",
+    "name": "Overtime pay",
+    "file": "2166-overtime-pay.apl",
+    "summary": "مثال 2166 — حساب الأوفر تايم"
+  },
+  {
+    "number": "2167",
+    "name": "Unit price for comparison",
+    "file": "2167-unit-price.apl",
+    "summary": "مثال 2167 — سعر الوحدة للمقارنة"
+  },
+  {
+    "number": "2168",
+    "name": "Number of pages",
+    "file": "2168-pagination.apl",
+    "summary": "مثال 2168 — عدد الصفحات"
   }
 ]
