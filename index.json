@@ -14254,5 +14254,239 @@
     "name": "Comparing subscription plans",
     "file": "2376-compare-plans.apl",
     "summary": "مثال 2376 — مقارنة خطط اشتراك"
+  },
+  {
+    "number": "2377",
+    "name": "Subject and predicate of a nominal sentence",
+    "file": "2377-mubtada-khabar.apl",
+    "summary": "مثال 2377 — المبتدأ والخبر"
+  },
+  {
+    "number": "2378",
+    "name": "The subjunctive verb",
+    "file": "2378-mansub-verb.apl",
+    "summary": "مثال 2378 — الفعل المضارع المنصوب"
+  },
+  {
+    "number": "2379",
+    "name": "The jussive verb",
+    "file": "2379-majzum-verb.apl",
+    "summary": "مثال 2379 — الفعل المجزوم"
+  },
+  {
+    "number": "2380",
+    "name": "The direct object",
+    "file": "2380-mafool-bih.apl",
+    "summary": "مثال 2380 — المفعول به"
+  },
+  {
+    "number": "2381",
+    "name": "The passive subject",
+    "file": "2381-naib-fail.apl",
+    "summary": "مثال 2381 — نائب الفاعل"
+  },
+  {
+    "number": "2382",
+    "name": "The passive participle",
+    "file": "2382-ism-mafool.apl",
+    "summary": "مثال 2382 — اسم المفعول"
+  },
+  {
+    "number": "2383",
+    "name": "The instrument noun",
+    "file": "2383-ism-ala.apl",
+    "summary": "مثال 2383 — اسم الآلة"
+  },
+  {
+    "number": "2384",
+    "name": "The place noun",
+    "file": "2384-ism-makan.apl",
+    "summary": "مثال 2384 — اسم المكان"
+  },
+  {
+    "number": "2385",
+    "name": "The intensive form",
+    "file": "2385-mubalagha.apl",
+    "summary": "مثال 2385 — صيغة المبالغة"
+  },
+  {
+    "number": "2386",
+    "name": "Plurals ending in taa",
+    "file": "2386-jam-taa.apl",
+    "summary": "مثال 2386 — جمع الأسماء بالتاء"
+  },
+  {
+    "number": "2387",
+    "name": "The plural of a plural",
+    "file": "2387-jam-jam.apl",
+    "summary": "مثال 2387 — جمع الجمع"
+  },
+  {
+    "number": "2388",
+    "name": "Compound question words",
+    "file": "2388-compound-question.apl",
+    "summary": "مثال 2388 — أدوات الاستفهام المركبة"
+  },
+  {
+    "number": "2389",
+    "name": "The interrogative kam",
+    "file": "2389-kam-istifham.apl",
+    "summary": "مثال 2389 — كم الاستفهامية"
+  },
+  {
+    "number": "2390",
+    "name": "Indefinite and definite",
+    "file": "2390-nakira-marifa.apl",
+    "summary": "مثال 2390 — النكرة والمعرفة"
+  },
+  {
+    "number": "2391",
+    "name": "Separate pronouns",
+    "file": "2391-damir-munfasil.apl",
+    "summary": "مثال 2391 — الضمائر المنفصلة"
+  },
+  {
+    "number": "2392",
+    "name": "The separating pronoun",
+    "file": "2392-damir-fasl.apl",
+    "summary": "مثال 2392 — ضمير الفصل"
+  },
+  {
+    "number": "2393",
+    "name": "The diminutive",
+    "file": "2393-tasghir.apl",
+    "summary": "مثال 2393 — التصغير"
+  },
+  {
+    "number": "2394",
+    "name": "Weak verb changes",
+    "file": "2394-ialal.apl",
+    "summary": "مثال 2394 — الإعلال في الأفعال المعتلة"
+  },
+  {
+    "number": "2395",
+    "name": "The soft alif at the end of a verb",
+    "file": "2395-alif-layyina.apl",
+    "summary": "مثال 2395 — الألف اللينة في آخر الفعل"
+  },
+  {
+    "number": "2396",
+    "name": "Open taa versus ta marbuta",
+    "file": "2396-taa-maftuha.apl",
+    "summary": "مثال 2396 — التاء المفتوحة والمربوطة"
+  },
+  {
+    "number": "2397",
+    "name": "The morphological pattern",
+    "file": "2397-mizan-sarfi.apl",
+    "summary": "مثال 2397 — الميزان الصرفي"
+  },
+  {
+    "number": "2398",
+    "name": "La negating the genus",
+    "file": "2398-la-nafiya-jins.apl",
+    "summary": "مثال 2398 — لا النافية للجنس"
+  },
+  {
+    "number": "2399",
+    "name": "The vocative with a construct",
+    "file": "2399-munada-mudaf.apl",
+    "summary": "مثال 2399 — المنادى المضاف"
+  },
+  {
+    "number": "2400",
+    "name": "Conjugating the present tense",
+    "file": "2400-present-conjugation.apl",
+    "summary": "مثال 2400 — تصريف المضارع"
+  },
+  {
+    "number": "2401",
+    "name": "Negative commands",
+    "file": "2401-negative-command.apl",
+    "summary": "مثال 2401 — النهي"
+  },
+  {
+    "number": "2402",
+    "name": "The answer clause",
+    "file": "2402-conditional-answer.apl",
+    "summary": "مثال 2402 — جواب الشرط"
+  },
+  {
+    "number": "2403",
+    "name": "Fronting the object for emphasis",
+    "file": "2403-word-order-emphasis.apl",
+    "summary": "مثال 2403 — تقديم المفعول للتشديد"
+  },
+  {
+    "number": "2404",
+    "name": "Water bill",
+    "file": "2404-water-bill.apl",
+    "summary": "مثال 2404 — فاتورة المياه"
+  },
+  {
+    "number": "2405",
+    "name": "A study plan",
+    "file": "2405-study-plan.apl",
+    "summary": "مثال 2405 — خطة مذاكرة"
+  },
+  {
+    "number": "2406",
+    "name": "Sleep hours",
+    "file": "2406-sleep-hours.apl",
+    "summary": "مثال 2406 — ساعات النوم"
+  },
+  {
+    "number": "2407",
+    "name": "Comparing internet plans",
+    "file": "2407-internet-plans.apl",
+    "summary": "مثال 2407 — مقارنة عروض الإنترنت"
+  },
+  {
+    "number": "2408",
+    "name": "Family trip cost",
+    "file": "2408-trip-cost.apl",
+    "summary": "مثال 2408 — تكلفة رحلة عائلية"
+  },
+  {
+    "number": "2409",
+    "name": "Splitting rent",
+    "file": "2409-rent-split.apl",
+    "summary": "مثال 2409 — تقسيم الإيجار"
+  },
+  {
+    "number": "2410",
+    "name": "Profit on selling a car",
+    "file": "2410-car-profit.apl",
+    "summary": "مثال 2410 — ربح بيع عربية"
+  },
+  {
+    "number": "2411",
+    "name": "An exercise plan",
+    "file": "2411-exercise-plan.apl",
+    "summary": "مثال 2411 — جدول تمارين"
+  },
+  {
+    "number": "2412",
+    "name": "Scaling a recipe",
+    "file": "2412-recipe-scaling.apl",
+    "summary": "مثال 2412 — تكبير مقادير وصفة"
+  },
+  {
+    "number": "2413",
+    "name": "Phone bill",
+    "file": "2413-phone-bill.apl",
+    "summary": "مثال 2413 — فاتورة التليفون"
+  },
+  {
+    "number": "2414",
+    "name": "Grocery list total",
+    "file": "2414-grocery-total.apl",
+    "summary": "مثال 2414 — مجموع قايمة مشتريات"
+  },
+  {
+    "number": "2415",
+    "name": "Monthly summary",
+    "file": "2415-monthly-summary.apl",
+    "summary": "مثال 2415 — ملخص الشهر"
   }
 ]
